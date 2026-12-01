@@ -22,7 +22,7 @@ export default function SiteHeader() {
       <nav
         aria-label="Main navigation"
         // h-15 (60px) is fixed so the bar keeps its size however large the text is
-        className="mx-auto flex h-15 max-w-screen-2xl items-center gap-x-4 sm:gap-x-12 px-4 sm:px-8"
+        className="flex h-15 max-w-screen-2xl items-center gap-x-4 sm:gap-x-12 px-4 sm:px-8"
       >
         {/* name, top left; clicking it always goes back to the home page */}
         <Link
