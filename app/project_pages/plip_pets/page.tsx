@@ -1,549 +1,572 @@
 "use client";
 import Image from "next/image";
-import {useState} from "react";
+import { useState } from "react";
 import SiteHeader from "../../components/SiteHeader";
+
 // Personal Portfolio Website
-// Plip Pets Subpage
+// Math Identity Matters Subpage
 // Eliot Pearson Jr
-// Developement Started: 5/2/25
+// Developement Started: 11/16/2026
 
 // cute candy stripe border for each gallery element
 function CandyFrame({ children }: { children: React.ReactNode }) {
-    return (
-      <div
-        className="rounded-2xl p-[10px] sm:p-1"
-        style={{
-          background:
-            "repeating-linear-gradient(45deg, rgba(255, 182, 193, 0.8) 0 14px, rgba(255, 255, 255, 0.8) 14px 28px, rgb(150, 218, 241, 0.8) 28px 42px, rgb(255, 255, 255, 0.8) 42px 56px)",
-        }}
-      >
-        {/* Your original white panel stays intact inside here */}
-        <div className="rounded-xl">
-          {children}
-        </div>
-      </div>
-    );
-  }
+  return (
+    <div
+      className="rounded-2xl p-[10px] sm:p-1"
+      style={{
+        background:
+        "repeating-linear-gradient(45deg, rgba(255, 182, 193, 0.8) 0 14px, rgba(255, 255, 255, 0.8) 14px 28px, rgb(150, 218, 241, 0.8) 28px 42px, rgb(255, 255, 255, 0.8) 42px 56px)",
+      }}
+    >
+      {/* white inner panel */}
+      <div className="rounded-xl">{children}</div>
+    </div>
+  );
+}
 
 export default function PlipPets() {
+  // lightbox state
+  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(
+    null
+  );
 
-    // varibles for selecting plip type descriptions
-    const [selectedPlip, setSelectedPlip] = useState<string | null>(null);
+  const [selectedApparelIndex, setSelectedApparelIndex] = useState<number | null>(
+    null
+  );
 
-    // descriptions for each plip type
-    const plipInfo: { [key: string]: string } = {
-        Cozy: "Cozy Plips enjoy warm treats like soups and tea. They love to nap and relax all day!",
-        Fluffy: "Fluffy Plips are soft and affectionate. Be careful as they are extraordinarily high-maintenance!",
-        Winter: "Winter Plips love to play in the snow and chilly treats like ice cream.",
-        Woodsy: "Woodsy Plips spend lots of time outdoors and aren't afraid to get their hands dirty. They adore fresh fruits. ",
-      };
+  // gallery images
+  const galleryItems = [
+    
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Logo.png",
+        alt: "Plip Pets Logo Render",
+    },
 
-    return (
-        // inner postcard background
-        <>
-        <SiteHeader />
-        <div className="bg-pink-100 text-stone-700 my-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Colors.png",
+        alt: "Plip Pets Logo Color Palette",
+    },
 
-            {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
-            <div className="flex flex-col mt-10">
-            
-                <Image
-                    className="rotate-350 mb-4 mx-auto block h-auto"
-                    src="/Sprites/Plip_Pets_Logo_Sticker_Transparent_.webp"
-                    width={400}
-                    height={300}
-                    alt="Plip Pets Logo Header"
-                />
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Capymel_1.png",
+        alt: "Plip Pets Capymel Art",
+    },
 
-                {/* Section Title - Plip Pets */}
-                <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
-                    <p className="font-heading text-4xl font-semibold">Plip Pets</p>
-                </div>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Kitsune_1.png",
+        alt: "Plip Pets Kistune Art",
+    },
 
-                {/* Holds split subsections */}
-                <div className="flex flex-col lg:flex-row gap-8 justify-center items-center">
-                    {/* Section Body - Summary */}
-                    <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full mb-5">
-                        <p className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular">
-                            Plip Pets is an indie game that I started development on in 2024.
-                            The game features cute collectible creatures called 'Plips' that you
-                            care for and call your own. You can feed them, play with them and much
-                            more. I developed this game using <b> Unity, </b> and created all of my assets
-                            in <b> Procreate.</b> Meet <b>Capymel</b> and his friends, take care of them, feed them
-                            crepes, and build everlasting friendships!
-                            <b> All characters are my own, and all art was created by myself.</b>
-                        </p>
-                    </div>
-                
+    {
+        type: "image",
+        src: "/Sprites/Capymel_And_Friend.png",
+        alt: "Plip Pets Capymel and Nymblu Art",
+    },
 
-                    {/* Stamps with logos of software products used */}
-                    <div className= "flex flex-row ml-5 mb-5">
-                        <a className="text-center">
-                            <Image
-                                className="rotate-4"
-                                src="/Sprites/Unity_Stamp.png"
-                                width={250}
-                                height={250}
-                                alt="Unity Logo Stamp"
-                            />
-                            <p className="text-lg font-semibold">Unity 2D</p>
-                        </a>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Nymblu_1.png",
+        alt: "Plip Pets Nymblu Art",
+    },
 
-                        <a className="text-center">
-                            <Image
-                                className="rotate-357"       
-                                src="/Sprites/Procreate_Stamp.webp"
-                                width={250}
-                                height={250}
-                                alt="Procreate Logo Stamp"
-                            />
-                            <p className="text-lg font-semibold">Procreate</p>
-                        </a>
-                    </div>
-                </div>
-                
-                {/* Section Title - Art Gallery */}
-                <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 mb-2">
-                    <p className="font-heading text-2xl font-semibold">Sprite and Concept Art Gallery</p>
-                </div>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Pets_Grass.png",
+        alt: "Plip Pets Key Art Render",
+    },
 
-                {/* Concept Art Images */}
-                {/* Gameplay Images - horizontal scrollable gallery */}
-                <CandyFrame>
-                <div className="bg-stone-50 my-2 mx-2 pt-8 pb-8 px-8 rounded-xl overflow-x-auto">
-                    <div className="flex space-x-6 items-center justify-start min-w-fit w-max">
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Pets_Type_Banner.png",
+        alt: "Plip Pets Type Icons",
+    },
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Capymel_Postcard_B.png"
-                            target="_self"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Capymel_Postcard_B.png"
-                                width={250}
-                                height={250}
-                                alt="Capymel Character Postcard Image"
-                            />
-                        </a>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Capymel_Phone_Wallpaper.png",
+        alt: "Plip Pets Capymel Phone Wallpaper",
+    },
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Kitsune_Postcard.webp"
-                            target="_self"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Kitsune_Postcard.webp"
-                                width={250}
-                                height={250}
-                                alt="Kistune Character Postcard Image"
-                            />
-                        </a>
+    
+    
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Tabby_Postcard.png"
-                            target="_self"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Tabby_Postcard.png"
-                                width={250}
-                                height={250}
-                                alt="Tabby Character Postcard Image"
-                            />
-                        </a>
+  ];
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Nimbus_Postcard.png"
-                            target="_self"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Nimbus_Postcard.png"
-                                width={250}
-                                height={250}
-                                alt="Nimbus Character Postcard Image"
-                            />
-                        </a>
+// Apparel gallery
+  const apparelGallery = [
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Low_Cortisol_Capymel.png",
+        alt: "Plip Pets Logo Render",
+    },
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Capymel_And_Friend.png"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Capymel_And_Friend.png"
-                                width={250}
-                                height={250}
-                                alt="Capymel and his blue friend Image"
-                            />
-                        </a>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Theyll_Never_Notice_Shirt.png",
+        alt: "Plip Pets Logo Color Palette",
+    },
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Crepe_Concept.png"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Crepe_Concept.png"
-                                width={250}
-                                height={250}
-                                alt="Crepe Concept for food in game feature Capymel"
-                            />
-                        </a>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/5_More_Minutes_Pink_Design.png",
+        alt: "Plip Pets Capymel Art",
+    },
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Sweets_Concept.webp"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Sweets_Concept.webp"
-                                width={250}
-                                height={250}
-                                alt="Sweet Food Concept Image"
-                            />
-                        </a>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Shirts_1.png",
+        alt: "Plip Pets Logo Render",
+    },
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Savory_Concept.webp"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Savory_Concept.webp"
-                                width={250}
-                                height={250}
-                                alt="Savory Food Concept Image"
-                            />
-                        </a>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Shirts_2.png",
+        alt: "Plip Pets Logo Color Palette",
+    },
 
-                        <a
-                            className="transition-transform ease-in-out hover:scale-110"
-                            href="/Sprites/Official_Clover_Concept_Art.png"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            <Image
-                                className="rounded-xl drop-shadow-lg"
-                                src="/Sprites/Official_Clover_Concept_Art.png"
-                                width={250}
-                                height={250}
-                                alt="Clover Concept Image"
-                            />
-                        </a>
-
-                       
-
-                    </div>
-                </div>
-                </CandyFrame>
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Shirts_3.png",
+        alt: "Plip Pets Capymel Art",
+    },
+  ];
 
 
-                {/* Section Title - Core Gameplay */}
-                <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 my-4">
-                    <p className="font-heading text-2xl font-semibold">Core Gameplay</p>
-                </div>
+  const openLightbox = (index: number) => {
+    setSelectedImageIndex(index);
+  };
 
-                {/* Gameplay Images - horizontal scrollable gallery, scales with screen */}
-                <CandyFrame>
-                <div className="bg-stone-50 my-2 mx-2 pt-8 pb-8 px-8 rounded-xl overflow-x-auto">
-                    <div className="flex space-x-6 items-center justify-start min-w-fit w-max">
+  const closeLightbox = () => {
+    setSelectedImageIndex(null);
+  };
 
-                        <a
-                        className="transition-transform ease-in-out hover:scale-110"
-                        href="/Sprites/Plip_Pets_Beta_Home.webp"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg"
-                            src="/Sprites/Plip_Pets_Beta_Home.webp"
-                            width={200}
-                            height={200}
-                            alt="Beta Home Screen Image"
-                        />
-                        </a>
+  const showPreviousImage = () => {
+    if (selectedImageIndex === null) return;
 
-                        <a
-                        className="transition-transform ease-in-out hover:scale-110"
-                        href="/Sprites/Capymel_Hungry_Concept.png"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg"
-                            src="/Sprites/Capymel_Hungry_Concept.png"
-                            width={200}
-                            height={200}
-                            alt="Capymel thinking about crepe Concept Image"
-                        />
-                        </a>
-
-                        <a
-                        className="transition-transform ease-in-out hover:scale-110"
-                        href="/Sprites/Plip_Pets_Beta_Fridge.webp"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg"
-                            src="/Sprites/Plip_Pets_Beta_Fridge.webp"
-                            width={200}
-                            height={200}
-                            alt="Beta Fridge Image"
-                        />
-                        </a>
-
-                        <a
-                        className="transition-transform ease-in-out hover:scale-110"
-                        href="/Sprites/Plip_Pets_Beta_Ball_Game.webp"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg"
-                            src="/Sprites/Plip_Pets_Beta_Ball_Game.webp"
-                            width={200}
-                            height={200}
-                            alt="Beta Ball Minigame Image"
-                        />
-                        </a>
-
-                        <a
-                        className="transition-transform ease-in-out hover:scale-110"
-                        href="/Sprites/Bath_Background-2-copy.webp"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg"
-                            src="/Sprites/Bath_Background-2-copy.webp"
-                            width={200}
-                            height={200}
-                            alt="Beta Bath Scene Image"
-                        />
-                        </a>
-
-                        <a
-                        className="transition-transform ease-in-out hover:scale-110"
-                        href="/Sprites/Beta_Title_Screen.webp"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg"
-                            src="/Sprites/Beta_Title_Screen.webp"
-                            width={200}
-                            height={200}
-                            alt="Beta Title Screen Image"
-                        />
-                        </a>
-
-                        <a
-                        className="transition-transform ease-in-out hover:scale-110"
-                        href="/Sprites/Clover_Help_Concept_2.webp"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg"
-                            src="/Sprites/Clover_Help_Concept_2.webp"
-                            width={200}
-                            height={200}
-                            alt="Clover Help Concept Image"
-                        />
-                        </a>
-
-                    </div>
-                </div>
-                </CandyFrame>
-
-
-                {/* Section Body - Core Gameplay */}
-                <div className="bg-pink-50 text-stone-800 ml-5 mr-5 my-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 font-regular">
-                    <p className="text-2xl font-regular">
-                        There are three major gameplay elements featured, being
-                        <b> Snack Time, Bath Time,</b> and <b> Play Time. </b>
-                        Each of the core features allows for the user to interact with
-                        their Plip, complete with a responsive UI. Snack time will alow you to
-                        decorate and feed your Plips delicious <b>Crepes</b>. Capymel loves to 
-                        crepes with lots of fruit!
-                    </p>
-                    
-                </div>
-
-                <div className="flex bg-pink-50 text-stone-800 ml-5 mr-5 my-5 p-4 rounded-2xl items-center border-2 border-rose-900/30 transition-opacity duration-300 font-regular text-align-centerr">
-
-                    <a
-                        className="transition-transform ease-in-out hover:scale-110 mx-auto"
-                        href="/Sprites/Plip_Pets_Crepe_Banner.png"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rounded-xl drop-shadow-lg justify-items-center"
-                            src="/Sprites/Plip_Pets_Crepe_Banner.png"
-                            width={600}
-                            height={600}
-                            alt="Capymel thinking about crepe Concept Image"
-                        />
-                        </a>
-                    
-                </div>
-
-                {/* Section Title - Plip Types */}
-                <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 mt-4 mb-4">
-                    <p className="font-heading text-2xl font-semibold">Types of Plips</p>
-                </div>
-
-                {/* Section Body - Types Introduction */}
-                <div className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 font-regular">
-                    <p className="text-2xl font-regular">
-                        Plips can be one of four different types: <b>Cozy, Fluffy, Winter, </b> or 
-                        <b> Woodsy.</b> Each different type generally prefers certain types of activities 
-                        and foods. In game, feeding Plips their favorite foods will increase their affection more!
-                        <b> Click the icons to learn more about what each type likes!</b>
-                    </p>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 items-center justify-items-center gap-10 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-
-                    {/* Icons to learn more about the types */}
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Cozy")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/Cozy_Button.webp"
-                            width={200}
-                            height={200}
-                            alt="Cozy Type Button"
-                        />
-                        <p className="text-xl font-semibold">Cozy</p>
-                    </div>
-
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Fluffy")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/Fluffy_Button.webp"
-                            width={200}
-                            height={200}
-                            alt="Fluffy Type Button"
-                        />
-                        <p className="text-xl font-semibold">Fluffy</p>
-                    </div>
-
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Winter")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/Winter_Button.webp"
-                            width={200}
-                            height={200}
-                            alt="Winter Type Button"
-                        />
-                        <p className="text-xl font-semibold">Winter</p>
-                    </div>
-
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Woodsy")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/Woodsy_Button.webp"
-                            width={200}
-                            height={200}
-                            alt="Woodsy Type Button"
-                        />
-                        <p className="text-xl font-semibold">Woodsy</p>
-                    </div>
-                    
-                </div>
-
-                {/* pop-up div that displays plip type info when clicked */}
-                {selectedPlip == "Fluffy" && (
-                    <div className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-xl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-                {selectedPlip == "Cozy" && (
-                    <div className="bg-orange-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-orange-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-xl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-                {selectedPlip == "Winter" && (
-                    <div className="bg-blue-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-blue-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-sl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-                {selectedPlip == "Woodsy" && (
-                    <div className="bg-emerald-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-emerald-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-xl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-
-            </div>
-            
-        </div>
-        </>
+    setSelectedImageIndex(
+      (selectedImageIndex - 1 + galleryItems.length) % galleryItems.length
     );
+  };
+
+  const showNextImage = () => {
+    if (selectedImageIndex === null) return;
+
+    setSelectedImageIndex(
+      (selectedImageIndex + 1) % galleryItems.length
+    );
+
+  };
+
+  // Functions for Apparel Gallery Lightbox
+
+  const openApparelLightbox = (index: number) => {
+    setSelectedApparelIndex(index);
+  };
+
+  const closeApparelLightbox = () => {
+    setSelectedApparelIndex(null);
+  };
+
+  const showPreviousApparel = () => {
+    if (selectedApparelIndex === null) return;
+
+    setSelectedApparelIndex(
+      (selectedApparelIndex - 1 + apparelGallery.length) % apparelGallery.length
+    );
+  };
+
+  const showNextApparel = () => {
+    if (selectedApparelIndex === null) return;
+
+    setSelectedApparelIndex(
+      (selectedApparelIndex + 1) % apparelGallery.length
+    );
+};
+
+  return (
+    // inner postcard background
+    <>
+    <SiteHeader />
+    <div className="bg-pink-100 text-stone-700 mb-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
+      {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
+      <div className="flex flex-col">
+
+        {/* Section Title - Plip Pets */}
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-5xl font-extrabold">
+            Plip Pets
+          </p>
+        </div>
+
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-3xl font-regular">Illustration, Print, Consumer Goods</p>
+        </div>
+
+        {/* Holds split subsections */}
+                <div className="flex flex-row justify-center items-center">
+        
+                      {/* Section Body - Summary */}
+                      <div className="flex flex-row sm:flex-row justify-center items-center w-full lg:w-full mb-5">
+                        <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-xl border-2 border-neutral-100 font-regular">
+                        Plip Pets is a handcrafted world full of cute, wondrous creatures known as 'Plips'.
+                        Join Capymel and his friends in making everyday the best it can be.
+                        Each has their own story and aesthetic; unique, playful, and just downright cute!
+                        </p>
+                      </div>
+        
+                      {/* Stamps with logos of software products used */}
+                      <div className="flex flex-col sm:flex-cols-2 md:flex-row lg:flex-row mb-2">
+                        <a className="text-center">
+                          <Image
+                            className="rotate-4"
+                            src="/Sprites/Canva_Logo_Stamp.png"
+                            width={150}
+                            height={150}
+                            alt="Canva Logo Stamp"
+                          />
+                          <p className="text-lg font-semibold">Canva</p>
+                          
+                        </a>
+
+                        <a className="text-center">
+                          <Image
+                            className="rotate-356"
+                            src="/Sprites/Procreate_Stamp.png"
+                            width={150}
+                            height={150}
+                            alt="Procreate Logo Stamp"
+                          />
+                          <p className="text-lg font-semibold">Procreate</p>
+                          
+                        </a>
+
+                        
+                      </div>
+                    </div>
+
+
+            <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 sm:justify-items-left md:justify-items-left lg:justify-items-left">
+                <p className="font-heading text-3xl font-bold">Meet Your Plips!</p>
+            </div>
+       
+            {/* Character Icons */}
+            <div className="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 gap-1 items-center justify-center">
+            <a
+                    className="transition-transform ease-in-out hover:scale-110"
+                    href=""
+                    target=""
+                    rel="noopener noreferrer"
+                >
+                <Image
+                    className="drop-shadow-lg"
+                    src="/Sprites/Profile_Squares/Capymel_Profile_Square.png"
+                    width={300}
+                    height={300}
+                    alt="Capymel Profile Icon"
+                />
+            </a>
+
+            <a
+                    className="transition-transform ease-in-out hover:scale-110"
+                    href=""
+                    target=""
+                    rel="noopener noreferrer"
+                >
+                <Image
+                    className="drop-shadow-lg"
+                    src="/Sprites/Profile_Squares/Pretzeal_Profile_Square.png"
+                    width={300}
+                    height={300}
+                    alt="Pretzeal Profile Icon"
+                />
+            </a>
+
+            <a
+                    className="transition-transform ease-in-out hover:scale-110"
+                    href=""
+                    target=""
+                    rel="noopener noreferrer"
+                >
+                <Image
+                    className="drop-shadow-lg"
+                    src="/Sprites/Profile_Squares/Nymblu_Profile_Square_1.png"
+                    width={300}
+                    height={300}
+                    alt="Nymblu Profile Icon"
+                />
+            </a>
+
+            <a
+                    className="transition-transform ease-in-out hover:scale-110"
+                    href=""
+                    target=""
+                    rel="noopener noreferrer"
+                >
+                <Image
+                    className="drop-shadow-lg"
+                    src="/Sprites/Profile_Squares/Flawnbe_Profile_Square.png"
+                    width={300}
+                    height={300}
+                    alt="Flawne Profile Icon"
+                />
+            </a>
+
+            <a
+                    className="transition-transform ease-in-out hover:scale-110"
+                    href=""
+                    target=""
+                    rel="noopener noreferrer"
+                >
+                <Image
+                    className="drop-shadow-lg"
+                    src="/Sprites/Profile_Squares/Squark_Profile_Square.png"
+                    width={300}
+                    height={300}
+                    alt="Squark Profile Icon"
+                />
+            </a>
+
+            <a
+                    className="transition-transform ease-in-out hover:scale-110"
+                    href=""
+                    target=""
+                    rel="noopener noreferrer"
+                >
+                <Image
+                    className="drop-shadow-lg"
+                    src="/Sprites/Profile_Squares/Kitsune_Profile_Square.png"
+                    width={300}
+                    height={300}
+                    alt="Kistune Profile Icon"
+                />
+            </a>
+            
+            </div>
+
+        {/* Responsive Gallery */}
+        <CandyFrame>
+          <div className="bg-stone-50 my-2 mx-2 p-6 rounded-xl">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {galleryItems.map((item, index) => (
+                <button
+                  key={item.src}
+                  type="button"
+                  onClick={() => openLightbox(index)}
+                  className="group relative overflow-hidden rounded-xl transition-transform duration-300 hover:scale-102 focus:outline-none"
+                >
+                  {item.type === "image" ? (
+                    <Image
+                      className="rounded-xl drop-shadow-lg w-full h-auto object-cover"
+                      src={item.src}
+                      width={600}
+                      height={600}
+                      alt={item.alt}
+                    />
+                  ) : (
+                    <div className="relative">
+                      <Image
+                        className="rounded-xl drop-shadow-lg w-full h-auto object-cover"
+                        src="/Sprites/roboceo/RoboCEO_Promo_Thumbnail.png"
+                        width={600}
+                        height={600}
+                        alt={item.alt}
+                      />
+
+                      <div className="absolute inset-0 flex items-center justify-center bg-black/20 rounded-xl">
+                        <div className="bg-white/90 text-black text-3xl rounded-full w-20 h-20 flex items-center justify-center shadow-lg">
+                          ▶
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="absolute inset-0 bg-black/0 group-hover:bg-white/10 transition-colors duration-300 rounded-xl" />
+                </button>
+              ))}
+            </div>
+          </div>
+        </CandyFrame>
+
+        {/* Lightbox */}
+        {selectedImageIndex !== null && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-200/70 p-4">
+            {/* Close Button */}
+            <button
+              type="button"
+              onClick={closeLightbox}
+              className="absolute top-5 right-5 text-stone-500 text-5xl font-bold hover:scale-110 transition-transform"
+              aria-label="Close lightbox"
+            >
+              ×
+            </button>
+
+            {/* Previous Button */}
+            <button
+              type="button"
+              onClick={showPreviousImage}
+              className="absolute left-4 sm:left-8 text-white text-5xl font-bold bg-stone-500 hover:bg-pink-300 px-4 py-2 rounded-full transition-colors"
+              aria-label="Previous image"
+            >
+              ‹
+            </button>
+
+            {/* Main Image */}
+            <div className="relative max-w-5xl w-full flex justify-center items-center">
+              {galleryItems[selectedImageIndex].type === "image" ? (
+                <Image
+                  className="rounded-2xl object-contain max-h-[85vh] w-auto h-auto"
+                  src={galleryItems[selectedImageIndex].src}
+                  width={1400}
+                  height={1400}
+                  alt={galleryItems[selectedImageIndex].alt}
+                />
+              ) : (
+                <video
+                  className="rounded-2xl max-h-[85vh] w-full bg-black"
+                  controls
+                  autoPlay
+                >
+                  <source
+                    src={galleryItems[selectedImageIndex].src}
+                    type="video/mp4"
+                  />
+                  Your browser does not support the video tag.
+                </video>
+              )}
+            </div>
+
+            {/* Next Button */}
+            <button
+              type="button"
+              onClick={showNextImage}
+              className="absolute right-4 sm:right-8 text-white text-5xl font-bold bg-stone-500 hover:bg-pink-300 px-4 py-2 rounded-full transition-colors"
+              aria-label="Next image"
+            >
+              ›
+            </button>
+          </div>
+        )}
+
+        <div className="text-stone-700 ml-7 mr-7 my-10 sm:justify-items-left md:justify-items-left lg:justify-items-left">
+                <p className="font-heading text-4xl font-bold">Branded Apparel</p>
+            </div>
+
+        {/* Responsive Apparel Gallery */}
+        <CandyFrame>
+          <div className="bg-stone-50 my-2 mx-2 p-6 rounded-xl">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {apparelGallery.map((item, index) => (
+                <button
+                  key={item.src}
+                  type="button"
+                  onClick={() => openApparelLightbox(index)}
+                  className="group relative overflow-hidden rounded-xl transition-transform duration-300 hover:scale-102 focus:outline-none"
+                >
+                  {item.type === "image" ? (
+                    <Image
+                      className="rounded-xl drop-shadow-lg w-full h-auto object-cover"
+                      src={item.src}
+                      width={600}
+                      height={600}
+                      alt={item.alt}
+                    />
+                  ) : (
+                    <div className="relative">
+                      <Image
+                        className="rounded-xl drop-shadow-lg w-full h-auto object-cover"
+                        src="/Sprites/roboceo/RoboCEO_Promo_Thumbnail.png"
+                        width={600}
+                        height={600}
+                        alt={item.alt}
+                      />
+
+                      <div className="absolute inset-0 flex items-center justify-center bg-black/20 rounded-xl">
+                        <div className="bg-white/90 text-black text-3xl rounded-full w-20 h-20 flex items-center justify-center shadow-lg">
+                          ▶
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="absolute inset-0 bg-black/0 group-hover:bg-white/10 transition-colors duration-300 rounded-xl" />
+                </button>
+              ))}
+            </div>
+          </div>
+        </CandyFrame>
+
+        
+
+        {/* Apparel Lightbox */}
+        {selectedApparelIndex !== null && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-200/70 p-4">
+            {/* Close Button */}
+            <button
+              type="button"
+              onClick={closeApparelLightbox}
+              className="absolute top-5 right-5 text-stone-500 text-5xl font-bold hover:scale-110 transition-transform"
+              aria-label="Close lightbox"
+            >
+              ×
+            </button>
+
+            {/* Previous Button */}
+            <button
+              type="button"
+              onClick={showPreviousApparel}
+              className="absolute left-4 sm:left-8 text-white text-5xl font-bold bg-stone-500 hover:bg-pink-300 px-4 py-2 rounded-full transition-colors"
+              aria-label="Previous image"
+            >
+              ‹
+            </button>
+
+            {/* Main Image */}
+            <div className="relative max-w-5xl w-full flex justify-center items-center">
+              {apparelGallery[selectedApparelIndex].type === "image" ? (
+                <Image
+                  className="rounded-2xl object-contain max-h-[85vh] w-auto h-auto"
+                  src={apparelGallery[selectedApparelIndex].src}
+                  width={1400}
+                  height={1400}
+                  alt={apparelGallery[selectedApparelIndex].alt}
+                />
+              ) : (
+                <video
+                  className="rounded-2xl max-h-[85vh] w-full bg-black"
+                  controls
+                  autoPlay
+                >
+                  <source
+                    src={apparelGallery[selectedApparelIndex].src}
+                    type="video/mp4"
+                  />
+                  Your browser does not support the video tag.
+                </video>
+              )}
+            </div>
+
+            {/* Next Button */}
+            <button
+              type="button"
+              onClick={showNextApparel}
+              className="absolute right-4 sm:right-8 text-white text-5xl font-bold bg-stone-500 hover:bg-pink-300 px-4 py-2 rounded-full transition-colors"
+              aria-label="Next image"
+            >
+              ›
+            </button>
+          </div>
+        )}
+
+<div className="justify-items-center items-center bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left border-2 border-neutral-100 text-2xl font-regular">
+                <p>© 2026 Plip Pets. All rights reserved.</p>
+            </div>
+      </div>
+    </div>
+    </>
+  );
 }
+
