@@ -181,7 +181,7 @@ export default function MIM() {
                         >
                         <Image
                             className="rotate-2 drop-shadow-lg"
-                            src="/Sprites/Playbook_Stamp.png"
+                            src="/Sprites/MIM_Stamp.png"
                             width={150}
                             height={150}
                             alt="Playbook Stamp Button"
