@@ -206,7 +206,7 @@ export default function STEMPathways() {
                 <a className="text-center">
                   <Image
                     className="rotate-4"
-                    src="/Sprites/Canva_Stamp.png"
+                    src="/Sprites/Canva_Logo_Stamp.png"
                     width={100}
                     height={100}
                     alt="Canva Logo Stamp"
