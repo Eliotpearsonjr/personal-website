@@ -57,7 +57,13 @@ export default function PlipPets() {
 
     {
         type: "image",
-        src: "/Sprites/plip_pets/Plip_Port_Kitsune_1.png",
+        src: "/Sprites/plip_pets/Plip_Port_Book.png",
+        alt: "Plip Pets Capymel and Nymblu Art",
+    },
+
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Kitsune_2.png",
         alt: "Plip Pets Kistune Art",
     },
 
@@ -70,6 +76,18 @@ export default function PlipPets() {
     {
         type: "image",
         src: "/Sprites/plip_pets/Plip_Port_Nymblu_1.png",
+        alt: "Plip Pets Nymblu Art",
+    },
+
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Kitsune_1.png",
+        alt: "Plip Pets Capymel and Nymblu Art",
+    },
+
+    {
+        type: "image",
+        src: "/Sprites/plip_pets/Plip_Port_Types_Square.png",
         alt: "Plip Pets Nymblu Art",
     },
 
@@ -101,37 +119,37 @@ export default function PlipPets() {
     {
         type: "image",
         src: "/Sprites/plip_pets/Low_Cortisol_Capymel.png",
-        alt: "Plip Pets Logo Render",
+        alt: "Capymel_Shirt_Design_2",
     },
 
     {
         type: "image",
         src: "/Sprites/plip_pets/Theyll_Never_Notice_Shirt.png",
-        alt: "Plip Pets Logo Color Palette",
+        alt: "Capymel_Shirt_Design_2",
     },
 
     {
         type: "image",
         src: "/Sprites/plip_pets/5_More_Minutes_Pink_Design.png",
-        alt: "Plip Pets Capymel Art",
+        alt: "Capymel_Shirt_Design_3",
     },
 
     {
         type: "image",
         src: "/Sprites/plip_pets/Plip_Port_Shirts_1.png",
-        alt: "Plip Pets Logo Render",
+        alt: "Capymel_Shirt_Concept_2",
     },
 
     {
         type: "image",
         src: "/Sprites/plip_pets/Plip_Port_Shirts_2.png",
-        alt: "Plip Pets Logo Color Palette",
+        alt: "Capymel_Shirt_Concept_2",
     },
 
     {
         type: "image",
         src: "/Sprites/plip_pets/Plip_Port_Shirts_3.png",
-        alt: "Plip Pets Capymel Art",
+        alt: "Capymel_Shirt_Concept_3",
     },
   ];
 
@@ -207,14 +225,14 @@ export default function PlipPets() {
         </div>
 
         {/* Holds split subsections */}
-                <div className="flex flex-row justify-center items-center">
+            <div className="flex flex-row justify-center items-center">
         
                       {/* Section Body - Summary */}
                       <div className="flex flex-row sm:flex-row justify-center items-center w-full lg:w-full mb-5">
                         <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-xl border-2 border-neutral-100 font-regular">
-                        Plip Pets is a handcrafted world full of cute, wondrous creatures known as 'Plips'.
+                        Plip Pets is a handcrafted world full of adorable, wondrous creatures known as 'Plips'.
                         Join Capymel and his friends in making everyday the best it can be.
-                        Each has their own story and aesthetic; unique, playful, and just downright cute!
+                        Each Plip has their own story and aesthetic; unique, playful, and just downright cute!
                         </p>
                       </div>
         
@@ -242,9 +260,7 @@ export default function PlipPets() {
                           />
                           <p className="text-lg font-semibold">Procreate</p>
                           
-                        </a>
-
-                        
+                        </a>     
                       </div>
                     </div>
 

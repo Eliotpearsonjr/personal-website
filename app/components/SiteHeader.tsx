@@ -18,7 +18,7 @@ export default function SiteHeader() {
 
   return (
     // sticky: stays pinned to the top of the screen while the page scrolls under it
-    <header className="sticky top-0 z-50 w-full bg-white border-b border-stone-200">
+    <header className="sticky top-0 z-50 w-full bg-white border-b border-stone-200 overflow-x-auto">
       <nav
         aria-label="Main navigation"
         // h-15 (60px) is fixed so the bar keeps its size however large the text is

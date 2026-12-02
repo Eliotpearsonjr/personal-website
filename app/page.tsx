@@ -84,12 +84,11 @@ function FullBleedBanner({
           priority={false}
         />
 
-
-
-          <div className="absolute flex items-center justify-right text-2xl sm:text-5xl font-bold ml-20 text-white mt-15 w-100 sm:w-100 md:w-200 lg:w-200">
-              <p>Bold brand strategy. Unforgettable visual style.</p>
+          <div className="absolute flex items-center justify-right text-2xl sm:text-5xl font-bold ml-8 sm:ml-10 md:ml-20 lg:ml-20 text-white mt-10 sm:mt-10 md:mt-15 lg:mt-15 w-100 sm:w-100 md:w-200 lg:w-200">
+              <p>Bold brand design. <br />
+                Unforgettable visual style.</p>
             </div>
-        
+       
       </div>
       
     </div>
@@ -214,7 +213,7 @@ export default function Home() {
          {/* Occupational Line */}
          <div className="text-stone-700 sm:justify-items-left md:justify-items-center lg:justify-items-center">
 
-          <p className="font-heading text-2xl font-regular mt-5">Graphic Designer, Brand Strategist, Web Developer</p>
+          <p className="font-heading text-2xl font-regular ml-5 sm:ml-10 md:ml-0 lg:ml-0 mt-5">Graphic Designer, Brand Strategist, Web Developer</p>
         </div>
 
         <div className="bg-pink-100 relative w-full max-w-screen text-stone-700 pb-10 sm:justify-items-left md:justify-items-center lg:justify-items-center">
@@ -224,11 +223,34 @@ export default function Home() {
           </h2>
 
           {/* latest work, horizontally scrolling gallery */}
-        <LatestWorkGallery />
+        <LatestWorkGallery /> 
         </div>
 
+
+        <div className="grid grid-cols-2 items-center justify-items-center ">
+          <a
+            className="transition-transform ease-in-out hover:scale-110"
+           
+            >
+              <Image
+                className="drop-shadow-lg"
+                src="/Sprites/Mail_Button.png"
+                width={400}
+                height={400}
+                alt="Mail Me Button"
+              />
+          </a>
+
+          <p className="text-sm sm:text-xl md:text-2xl lg:text-2xl overflow-hidden">
+            Feel free to sent me an email at <br />
+            <b>eliotnumber2@gmail.com </b> <br />
+            for business inquiries.
+          </p>
+      </div>
  
       </div>
+
+      
     </div>
     </>
   );

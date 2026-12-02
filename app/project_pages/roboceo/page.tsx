@@ -98,16 +98,9 @@ export default function Roboceo() {
     // inner postcard background
     <>
     <SiteHeader />
-    <div className="bg-pink-100 text-stone-700 my-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
+    <div className="bg-pink-100 text-stone-700 mb-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
       {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
       <div className="flex flex-col">
-        <Image
-          className="mx-auto block w-screen mt-2 mb-7"
-          src="/Sprites/roboceo/RoboCEO_Theme_Banner.png"
-          width={2000}
-          height={400}
-          alt="LET'S GO Logo Header"
-        />
 
         {/* Section Title - RoboCEO */}
         <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
