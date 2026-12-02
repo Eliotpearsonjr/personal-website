@@ -309,7 +309,7 @@ export default function PlipPets() {
                 >
                 <Image
                     className="drop-shadow-lg"
-                    src="/Sprites/Profile_Squares/Nymblu_Profile_Square_1.png"
+                    src="/Sprites/Profile_Squares/Nymblu_Profile_Square_3.png"
                     width={300}
                     height={300}
                     alt="Nymblu Profile Icon"
