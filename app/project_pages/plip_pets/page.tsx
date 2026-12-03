@@ -12,7 +12,7 @@ import SiteHeader from "../../components/SiteHeader";
 function CandyFrame({ children }: { children: React.ReactNode }) {
   return (
     <div
-      className="rounded-2xl p-[10px] sm:p-1"
+      className="rounded-2xl p-[2px]"
       style={{
         background:
         "repeating-linear-gradient(45deg, rgba(255, 182, 193, 0.8) 0 14px, rgba(255, 255, 255, 0.8) 14px 28px, rgb(150, 218, 241, 0.8) 28px 42px, rgb(255, 255, 255, 0.8) 42px 56px)",
@@ -214,14 +214,14 @@ export default function PlipPets() {
       <div className="flex flex-col">
 
         {/* Section Title - Plip Pets */}
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-5xl font-extrabold">
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-xl sm:text-xl md:text-3xl lg:text-4xl font-extrabold">
             Plip Pets
           </p>
         </div>
 
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-3xl font-regular">Illustration, Print, Consumer Goods</p>
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-lg sm:text-lg md:text-2xl lg:text-3xl font-semibold">Illustration, Print, Consumer Goods</p>
         </div>
 
         {/* Holds split subsections */}
@@ -229,7 +229,7 @@ export default function PlipPets() {
         
                       {/* Section Body - Summary */}
                       <div className="flex flex-row sm:flex-row justify-center items-center w-full lg:w-full mb-5">
-                        <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-xl border-2 border-neutral-100 font-regular">
+                        <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
                         Plip Pets is a handcrafted world full of adorable, wondrous creatures known as 'Plips'.
                         Join Capymel and his friends in making everyday the best it can be.
                         Each Plip has their own story and aesthetic; unique, playful, and just downright cute!
@@ -246,7 +246,7 @@ export default function PlipPets() {
                             height={150}
                             alt="Canva Logo Stamp"
                           />
-                          <p className="text-lg font-semibold">Canva</p>
+                          <p className="text-sm sm:text-sm md:text-md lg:text-lg font-semibold">Canva</p>
                           
                         </a>
 
@@ -258,14 +258,14 @@ export default function PlipPets() {
                             height={150}
                             alt="Procreate Logo Stamp"
                           />
-                          <p className="text-lg font-semibold">Procreate</p>
+                          <p className="text-sm sm:text-sm md:text-md lg:text-lg font-semibold">Procreate</p>
                           
                         </a>     
                       </div>
                     </div>
 
 
-            <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 sm:justify-items-left md:justify-items-left lg:justify-items-left">
+            <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-left lg:justify-items-left">
                 <p className="font-heading text-3xl font-bold">Meet Your Plips!</p>
             </div>
        
@@ -577,7 +577,7 @@ export default function PlipPets() {
           </div>
         )}
 
-<div className="justify-items-center items-center bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left border-2 border-neutral-100 text-2xl font-regular">
+            <div className="justify-items-center items-center bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left border-2 border-neutral-100 text-left text-sm sm:text-sm md:text-lg lg:text-2xl font-regular">
                 <p>© 2026 Plip Pets. All rights reserved.</p>
             </div>
       </div>

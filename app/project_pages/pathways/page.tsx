@@ -12,7 +12,7 @@ import SiteHeader from "../../components/SiteHeader";
 function CandyFrame({ children }: { children: React.ReactNode }) {
   return (
     <div
-      className="rounded-2xl p-[10px] sm:p-1"
+      className="rounded-2xl p-[2px]"
       style={{
         background:
           "repeating-linear-gradient(45deg, rgba(255, 221, 182, 0.8) 0 14px, rgba(255, 255, 255, 0.8) 14px 28px, rgb(150, 218, 241, 0.8) 28px 42px, rgb(255, 255, 255, 0.8) 42px 56px)",
@@ -175,8 +175,8 @@ export default function STEMPathways() {
         
 
         {/* Section Title - STEM Pathways */}
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-4xl font-semibold">
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-xl sm:text-xl md:text-3xl lg:text-4xl font-extrabold">
             LET'S GO - STEM Pathways
           </p>
 
@@ -186,8 +186,8 @@ export default function STEMPathways() {
         
 
         {/* Section Title - Promotional Materials */}
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-3xl font-regular">Identity, Social Media, Web Design, Short Form Video</p>
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-lg sm:text-lg md:text-2xl lg:text-3xl font-semibold">Identity, Social Media, Web Design, Short Form Video</p>
         </div>
 
         {/* Holds split subsections */}
@@ -195,7 +195,7 @@ export default function STEMPathways() {
 
               {/* Section Body - Summary */}
               <div className="flex flex-col sm:flex-row justify-center items-center w-full lg:w-full mb-5">
-                <p className="text-stone-800 mx-6 mb-5 p-4 text-left border-b-2 border-orange-900/10 pb-2 transition-opacity duration-300 text-xl font-regular">
+                <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
                   I aimed to curate a bright and visually distinct aesthetic for this project, since STEM Pathways serves as LET'S GO's 
                   flagship Summer program dedicated to teaching Robotics and 3D Design.
                 </p>
@@ -211,7 +211,7 @@ export default function STEMPathways() {
                     height={100}
                     alt="Canva Logo Stamp"
                   />
-                  <p className="text-lg font-semibold">Canva</p>
+                  <p className="text-sm sm:text-sm md:text-md lg:text-lg font-semibold">Canva</p>
                   
                 </a> 
 
@@ -223,7 +223,7 @@ export default function STEMPathways() {
                     height={100}
                     alt="Wix Logo Stamp"
                   />
-                  <p className="text-lg font-semibold">Wix</p>
+                  <p className="text-sm sm:text-sm md:text-md lg:text-lg font-semibold">Wix</p>
                   
                 </a>
               </div>
