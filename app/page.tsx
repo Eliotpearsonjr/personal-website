@@ -213,7 +213,7 @@ export default function Home() {
          {/* Occupational Line */}
          <div className="text-stone-700 sm:justify-items-left md:justify-items-center lg:justify-items-center">
 
-          <p className="font-heading text-2xl font-regular ml-5 sm:ml-10 md:ml-0 lg:ml-0 mt-5">Graphic Designer, Brand Strategist, Web Developer</p>
+          <p className="font-heading text-xl sm:text-xl md:text-2xl lg:text-2xl font-regular ml-5 sm:ml-10 md:ml-0 lg:ml-0 mt-5">Graphic Designer, Brand Strategist, Web Developer, & Illustrator</p>
         </div>
 
         <div className="bg-pink-100 relative w-full max-w-screen text-stone-700 pb-10 sm:justify-items-left md:justify-items-center lg:justify-items-center">

@@ -9,7 +9,7 @@ import SiteHeader from "../components/SiteHeader";
 function CandyFrame({ children }: { children: React.ReactNode }) {
     return (
       <div
-        className="rounded-2xl p-[10px] sm:p-2 mx-10 mb-10"
+        className="rounded-2xl p-[10px] sm:p-2 mx-1 sm:mx-1 md:mx-10 lg:mx-10 mb-10"
         style={{
           background:
             "repeating-linear-gradient(45deg, rgba(255, 182, 193, 0.8) 0 14px, rgba(255, 255, 255, 0.8) 14px 28px, rgb(150, 218, 241, 0.8) 28px 42px, rgb(255, 255, 255, 0.8) 42px 56px)",
@@ -30,7 +30,7 @@ export default function Work() {
         <SiteHeader />
         <div className="bg-pink-50 text-stone-700 p-4 border-2 border-rose-200 transition-opacity duration-300">
 
-            <div className="justify-items-center items-center bg-white text-stone-800 mx-10 my-10 p-4 rounded-2xl text-left border-2 border-neutral-100 transition-opacity duration-300 text-2xl font-regular">
+            <div className="justify-items-center items-center bg-white text-stone-800 mx-1 sm:mx-1 md:mx-10 my-4 sm;my-4 md:my-8 lg:my-10 p-4 rounded-2xl text-center border-2 border-neutral-100 transition-opacity duration-300 text-sm font-regular">
                 <p>Welcome to my Portfolio of Design Work. Choose a project to learn more!</p>
             </div>
 
@@ -248,7 +248,7 @@ export default function Work() {
                 </div>
             </CandyFrame>
 
-            <div className="justify-items-center items-center bg-white text-stone-800 mx-10 my-5 p-4 rounded-2xl text-left border-2 border-neutral-100 transition-opacity duration-300 text-2xl font-regular">
+            <div className="justify-items-center items-center bg-white text-stone-800 mx-1 sm:mx-1 md:mx-10 my-5 p-4 rounded-2xl text-center border-2 border-neutral-100 transition-opacity duration-300 text-sm font-regular">
                 <p>© 2026 Eliot Pearson Jr. All rights reserved.</p>
             </div>
 
