@@ -34,14 +34,6 @@ export default function Swatches() {
 
             {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
             <div className="flex flex-col mt-10">
-            
-                <Image
-                    className="mx-auto block h-auto"
-                    src="/Sprites/Swatches_Logo_Big.webp"
-                    width={400}
-                    height={400}
-                    alt="Swatches Logo Header"
-                />
 
                 {/* Section Title - Beer N Bots */}
                 <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mt-4 mb-4">
