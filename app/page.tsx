@@ -242,7 +242,7 @@ export default function Home() {
           </a>
 
           <p className="text-sm sm:text-xl md:text-2xl lg:text-2xl overflow-hidden">
-            Feel free to sent me an email at <br />
+            Feel free to send me an email at <br />
             <b>eliotnumber2@gmail.com </b> <br />
             for business inquiries.
           </p>
