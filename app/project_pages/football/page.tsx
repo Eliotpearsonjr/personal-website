@@ -101,13 +101,6 @@ export default function CCLPlaybook() {
     <div className="bg-pink-100 text-stone-700 my-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
       {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
       <div className="flex flex-col">
-        <Image
-          className="mx-auto block w-screen mt-2 mb-7"
-          src="/Sprites/football/Football_Portfolio_Banner.png"
-          width={2000}
-          height={400}
-          alt="Career Connected Learning Playbook Header"
-        />
 
         {/* Section Title - RoboCEO */}
         <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
@@ -145,7 +138,7 @@ export default function CCLPlaybook() {
 
         {/* Section Title - Promotional Materials */}
         <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 mb-2">
-          <p className="font-heading text-2xl font-semibold">Promotional Materials</p>
+          <p className="font-heading text-2xl font-semibold">Portfolio Contents</p>
         </div>
 
         <div className="bg-pink-50 text-stone-800 ml-5 mr-5 my-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 font-regular">
