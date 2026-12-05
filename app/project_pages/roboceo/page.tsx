@@ -103,9 +103,29 @@ export default function Roboceo() {
       <div className="flex flex-col">
 
         {/* Section Title - RoboCEO */}
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
-          <p className="font-heading text-4xl font-semibold">
-            RoboCEO - Inspiring Innovation, Empowering Futures
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-xl sm:text-xl md:text-3xl lg:text-4xl font-extrabold">
+          LET'S GO - RoboCEO
+          </p>
+        </div>
+
+        {/* Core Skills Tags */}
+        <div className="flex border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center justify-center">
+
+          <p className="bg-rose-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Brand Identity 
+          </p>
+
+          <p className="bg-yellow-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Social Media Marketing
+          </p>
+
+          <p className="bg-orange-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Short-Form Video
+          </p>
+
+          <p className="bg-teal-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Print & Prepress
           </p>
         </div>
 
@@ -114,12 +134,12 @@ export default function Roboceo() {
           {/* Section Body - Summary */}
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full mb-5">
-            <p className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular">
-              RoboCEO is LET'S GO's largest fundraising event. Attracting
-              tech and business leaders from across the greater Baltimore-DC
-              area, RoboCEO serves as amazing, action packed night of
-              networking and fun for the whole family! I used <b>Canva </b>
-              to create refreshing designs for the organization's digital presence.
+            <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
+              My intention for RoboCEO was to create enaging materials for
+              driving sponsorhips, and visually enticing social media graphics,
+              highlighting event participants. Using industrial elements and
+              striking colors, my goal was to create an energentic visual
+              identity while maintaining a corporate appeal.
             </p>
           </div>
 
@@ -141,16 +161,6 @@ export default function Roboceo() {
         {/* Section Title - Promotional Materials */}
         <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 mb-2">
           <p className="font-heading text-2xl font-semibold">Promotional Materials</p>
-        </div>
-
-        <div className="bg-pink-50 text-stone-800 ml-5 mr-5 my-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 font-regular">
-          <p className="text-2xl font-regular">
-            My intention for RoboCEO was to create enaging materials for
-            driving sponsorhips, and visually enticing social media graphics,
-            highlighting event participants. Using industrial elements and
-            striking colors, my goal was to create an energentic visual
-            identity while maintaining a corporate appeal.
-          </p>
         </div>
 
         {/* Responsive Gallery */}

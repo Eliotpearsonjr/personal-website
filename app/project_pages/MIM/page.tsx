@@ -126,13 +126,25 @@ export default function MIM() {
 
         {/* Section Title - RoboCEO */}
         <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-4xl font-semibold">
+          <p className="font-heading text-xl sm:text-xl md:text-3xl lg:text-4xl font-extrabold">
             Math Identity Matters
           </p>
         </div>
 
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-3xl font-regular">Identity, Print, Digital Flipbook</p>
+        {/* Core Skills Tags */}
+        <div className="flex border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center justify-center">
+
+          <p className="bg-rose-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Brand Identity 
+          </p>
+
+          <p className="bg-green-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Consumer Goods
+          </p>
+
+          <p className="bg-teal-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Print & Prepress
+          </p>
         </div>
 
         {/* Holds split subsections */}

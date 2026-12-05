@@ -95,15 +95,15 @@ export default function About() {
                     <CandyFrame>
                         {/* Section Body - Additional Information */}
                         <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-3 bg-neutral-50 rounded-xl px-1 sm:px-1 md:px-2 lg:px-2 py-5 sm:py-5 md:py-15 lg:py-15 justify-center items-left gap-4 mx-2 my-2">
-                            <p className="bg-rose-300 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
+                            <p className="bg-pink-300 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
                                 Graphic Design
                             </p>
 
-                            <p className="bg-rose-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
+                            <p className="bg-rose-300 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
                                 Illustration
                             </p>
 
-                            <p className="bg-red-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
+                            <p className="bg-rose-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
                                 Brand Strategy
                             </p>
 
@@ -120,11 +120,11 @@ export default function About() {
                             </p>
 
                             <p className="bg-lime-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
-                            Logo Design
+                                Logo Design
                             </p>
 
                             <p className="bg-green-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">
-                                Typography
+                                Consumer Goods
                             </p>
 
                             <p className="bg-teal-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-xl font-bold drop-shadow-lg">

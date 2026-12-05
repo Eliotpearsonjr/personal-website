@@ -220,8 +220,28 @@ export default function PlipPets() {
           </p>
         </div>
 
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-lg sm:text-lg md:text-2xl lg:text-3xl font-semibold">Illustration, Print, Consumer Goods</p>
+        {/* Core Skills Tags */}
+        <div className="flex border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center justify-center">
+
+          <p className="bg-rose-300 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Illustration
+          </p>
+
+          <p className="bg-rose-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Brand Identity 
+          </p>
+
+          <p className="bg-lime-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Logo Design
+          </p>
+
+          <p className="bg-green-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Consumer Goods
+          </p>
+
+          <p className="bg-teal-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Print & Prepress
+          </p>
         </div>
 
         {/* Holds split subsections */}

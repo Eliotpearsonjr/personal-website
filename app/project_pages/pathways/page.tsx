@@ -185,9 +185,24 @@ export default function STEMPathways() {
 
         
 
-        {/* Section Title - Promotional Materials */}
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center">
-          <p className="font-heading text-lg sm:text-lg md:text-2xl lg:text-3xl font-semibold">Identity, Social Media, Web Design, Short Form Video</p>
+        {/* Core Skills Tags */}
+        <div className="flex border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center justify-center">
+
+          <p className="bg-yellow-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Social Media Marketing
+          </p>
+
+          <p className="bg-amber-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Frontend / Web Design
+          </p>
+
+          <p className="bg-orange-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Short-Form Video
+          </p>
+
+          <p className="bg-rose-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Brand Strategy
+          </p>
         </div>
 
         {/* Holds split subsections */}
