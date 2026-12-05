@@ -48,7 +48,7 @@ export default function About() {
                             <br />
                             Having been enamored by numerous brands, video games, and graphics when I was little, it only felt natural to 
                             dedicate myself to design as my artistic skills developed. Now, I bring that lifelong curiosity to my clients, 
-                            using my creativity and illustrations to build visual identities for brands that captivate and inspire others 
+                            using my creativity and illustrations to build visual identities for brands that captivate and inspire others, 
                             just as those early designs did for me.
                         </p>
                     </div>
