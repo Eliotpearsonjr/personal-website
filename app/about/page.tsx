@@ -17,21 +17,22 @@ export default function About() {
 
                 {/* Section Title - Welcome */}
                 <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
-                    <p className="font-heading text-4xl font-semibold">Welcome To My Website!</p>
+                    <p className="font-heading text-4xl font-semibold">Get To Know Me!</p>
                 </div>
 
                 {/* Holds split subsections */}
                 <div className="flex flex-col lg:flex-row gap-4 items-center">
                     {/* Section Body - Summary */}
                     <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full mb-5">
-                        <p className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular">
-                            Hello! My name is Eliot, and I am a front-end developer and UX Designer.
-                            I am also an illustrator! Ever since I was little I have always loved art
-                            and design, but I was quite interested in computers as well. Becoming a
-                            front-end developer with a focus on UI/UX has allowed for me to bridge the
-                            gap between my passions, which is why I made this website; I wanted a place
-                            to show off all of the projects, applications, and games that I have worked
-                            on, so please enjoy!
+                        <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-lg border-2 border-neutral-100 font-regular">
+                            Hi there, I’m Eliot!<br />
+                            <br  />
+                            I’ve been drawing and designing for as long as I can remember. My science fair presentations in grade school always turned 
+                            into "how can I make my poster board look the prettiest?, rather than having the coolest experiment of the class. <br />
+                            <br />
+                            Having been enamored by numerous brands, video games, and graphics when I was little, it only felt natural to 
+                            dedicate myself to design as my artistic skills developed. Now, I bring that lifelong curiosity to my clients, 
+                            using my creativity to build visual identities for brands that captivate and inspire others just as those early designs did for me.
                         </p>
                     </div>
                 
