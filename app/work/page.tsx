@@ -183,13 +183,14 @@ export default function Work() {
                     
 
                     <a
-                        className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
+                        //className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
                         style={{
                             ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_LETSGO.png')",
                         }}
-                        href="/project_pages/lets_go"
-                        target="_self"
-                        rel="noopener noreferrer"
+                        
+                        //href="/project_pages/lets_go"
+                        //target="_self"
+                        //rel="noopener noreferrer"
                         >
                         <div className="motion-target">
                             <Image

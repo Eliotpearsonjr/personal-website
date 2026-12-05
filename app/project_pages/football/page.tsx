@@ -35,37 +35,37 @@ export default function CCLPlaybook() {
     {
         type: "image",
         src: "/Sprites/football/Football_Title_Page.png",
-        alt: "RoboCEO Promo Material",
+        alt: "Football Scouting Report Porfolio Title Page",
     },
 
     {
         type: "image",
         src: "/Sprites/football/Footballp_Approach_1.png",
-        alt: "RoboCEO Driver Card Example",
+        alt: "Football Scouting Report Porfolio Title Page_Methodology",
     },
 
     {
         type: "image",
         src: "/Sprites/football/Footballp_Approach_2.png",
-        alt: "RoboCEO Style Sheet",
+        alt: "Football Scouting Report Porfolio Page 1",
     },
 
     {
         type: "image",
         src: "/Sprites/football/Footballp_Dowdell_1.png",
-        alt: "LET'S GO RoboCEO April 2026 Informational Flyer",
+        alt: "Football Scouting Report Porfolio Page 2",
     },
 
     {
         type: "image",
         src: "/Sprites/football/Footballp_Metayer_1.png",
-        alt: "LET'S GO RoboCEO April 2026 Informational Flyer",
+        alt: "Football Scouting Report Porfolio Page 3",
     },
 
     {
         type: "image",
         src: "/Sprites/football/Footballp_Metayer_2.png",
-        alt: "LET'S GO RoboCEO April 2026 Informational Flyer",
+        alt: "Football Scouting Report Porfolio Page 4",
     },
   ];
 
@@ -98,23 +98,40 @@ export default function CCLPlaybook() {
     // inner postcard background
     <>
     <SiteHeader />
-    <div className="bg-pink-100 text-stone-700 my-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
+    <div className="bg-pink-100 text-stone-700 mb-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
       {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
       <div className="flex flex-col">
 
-        {/* Section Title - RoboCEO */}
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
-          <p className="font-heading text-4xl font-semibold">
+        {/* Section Title - Scouting Report */}
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-xl sm:text-xl md:text-3xl lg:text-4xl font-extrabold">
             Scouting Report Portfolio Visualization
           </p>
+        </div>
+
+        {/* Core Skills Tags */}
+        <div className="flex border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center justify-center">
+
+          <p className="bg-pink-300 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Graphic Design
+          </p>
+
+          <p className="bg-teal-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Print & Prepress
+          </p>
+
+          <p className="bg-sky-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Sports Media
+          </p>
+
         </div>
 
         {/* Holds split subsections */}
         <div className="flex flex-col lg:flex-row gap-8 justify-center items-center">
           {/* Section Body - Summary */}
 
-          <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full mb-5">
-            <p className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular">
+          <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full">
+            <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-lg border-2 border-neutral-100 font-regular">
               This project was made per request of a client who wished to visualize their portfolio of
               scouting reports. <b> I DO NOT claim ownership of any of the metrics or written material, 
               which remians intellectual property of the client. </b> I used <b> Canva</b> to realize the client's vision.
@@ -127,22 +144,22 @@ export default function CCLPlaybook() {
               <Image
                 className="rotate-4"
                 src="/Sprites/Canva_Logo_Stamp.png"
-                width={250}
-                height={250}
+                width={150}
+                height={150}
                 alt="Canva Logo Stamp"
               />
-              <p className="text-lg font-semibold">Canva</p>
+              <p className="text-sm sm:text-sm md:text-md lg:text-lg font-semibold">Canva</p>
             </a>
           </div>
         </div>
 
         {/* Section Title - Promotional Materials */}
         <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 mb-2">
-          <p className="font-heading text-2xl font-semibold">Portfolio Contents</p>
+          <p className="font-heading text-3xl font-bold">Portfolio Contents</p>
         </div>
 
-        <div className="bg-pink-50 text-stone-800 ml-5 mr-5 my-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 font-regular">
-          <p className="text-2xl font-regular">
+        <div className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-lg border-2 border-neutral-100 font-regular">
+          <p>
             I wanted to capture the aesthetic found in online media and television for football games. Clean lines,
             bold fonts, and dark colors that matched each teams colors helped to create contrast, highlighting
             player performance.
@@ -152,7 +169,7 @@ export default function CCLPlaybook() {
         {/* Responsive Gallery */}
         <CandyFrame>
           <div className="bg-stone-50 my-2 mx-2 p-6 rounded-xl">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {galleryItems.map((item, index) => (
                 <button
                   key={item.src}

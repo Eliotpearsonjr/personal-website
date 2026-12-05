@@ -90,11 +90,28 @@ export default function Rise() {
       {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
       <div className="flex flex-col">
 
-        {/* Section Title - RISE */}
-        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
-          <p className="font-heading text-4xl font-semibold">
+        {/* Section Title - RISE  */}
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-xl sm:text-xl md:text-3xl lg:text-4xl font-extrabold">
             R.I.S.E. Arts Center of Baltimore
           </p>
+        </div>
+
+        {/* Core Skills Tags */}
+        <div className="flex border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center justify-center">
+
+          <p className="bg-pink-300 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Graphic Design
+          </p>
+
+          <p className="bg-rose-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Brand Identity 
+          </p>
+
+          <p className="bg-amber-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Frontend / Web Design
+          </p>
+
         </div>
 
         {/* Holds split subsections */}
@@ -102,10 +119,10 @@ export default function Rise() {
           {/* Section Body - Summary */}
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full mb-5">
-            <p className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular">
-              R.I.S.E Arts Center of Baltimore is dedicated to providing oppurtunity within fine arts primarily for
-              for underserved and neurodivergent youth in Baltimore City. I used <b>Canva </b> to create cohesive marketing and
-              sponsorship materials for the organization's fundraising campaigns.
+            <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
+              My goal for this project was to channel a vibrant aesthetic while maintaining a professional
+              look and feel. Branding colors were utilized to draw the reader's attention to core sponsorship
+              information.
             </p>
           </div>
 
@@ -116,11 +133,11 @@ export default function Rise() {
               <Image
                 className="rotate-4"
                 src="/Sprites/Canva_Logo_Stamp.png"
-                width={250}
-                height={250}
+                width={150}
+                height={150}
                 alt="Canva Logo Stamp"
               />
-              <p className="text-lg font-semibold">Canva</p>
+              <p className="text-sm sm:text-sm md:text-md lg:text-lg font-semibold">Canva</p>
             </a>
           </div>
         </div>
@@ -130,13 +147,7 @@ export default function Rise() {
           <p className="font-heading text-2xl font-semibold">Promotional Materials</p>
         </div>
 
-        <div className="bg-pink-50 text-stone-800 ml-5 mr-5 my-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 font-regular">
-          <p className="text-2xl font-regular">
-            My goal for this project was to channel a vibrant aesthetic while maintaining a professional
-            look and feel. Branding colors were utilized to draw the reader's attention to core sponsorship
-            information.
-          </p>
-        </div>
+        
 
         {/* Responsive Gallery */}
         <CandyFrame>
