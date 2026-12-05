@@ -41,7 +41,7 @@ export default function About() {
                         <a className="text-center">
                             <Image
                                 className="rounded-full border-10 border-white"
-                                src="/Sprites/Website_Profile_Icon.png"
+                                src="/Sprites/LinkedIn_Profile_Pic_Pink.png"
                                 width={350}
                                 height={350}
                                 alt="Image of Eliot Pearson Jr"
@@ -65,10 +65,10 @@ export default function About() {
                         <a className="text-center">
                             <Image
                                 // className="rounded-full border-8 border-white"
-                                src="/Sprites/About_Sticker_Button.png"
+                                src="/Sprites/About_Eliot_Sticker.png"
                                 width={500}
                                 height={500}
-                                alt="Image of Eliot Pearson Jr"
+                                alt="Sticker of Chibi Eliot"
                             />
                         </a>
 
