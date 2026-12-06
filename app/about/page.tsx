@@ -46,10 +46,8 @@ export default function About() {
                             I’ve been drawing and designing for as long as I can remember. My science fair presentations in grade school always turned 
                             into "how can I make my poster board look the prettiest?", rather than having the coolest experiment of the class. <br />
                             <br />
-                            Having been enamored by numerous brands, video games, and graphics when I was little, it only felt natural to 
-                            dedicate myself to design as my artistic skills developed. Now, I bring that lifelong curiosity to my clients, 
-                            using my creativity and illustrations to build visual identities for brands that captivate and inspire others, 
-                            just as those early designs did for me.
+                            Now, I bring that same eye for making ideas look their best to my clients, using illustration and design to craft visual 
+                            identities built to captivate and inspire.
                         </p>
                     </div>
                 
