@@ -35,7 +35,7 @@ export default function Contact() {
             </div>
             
             <div className="justify-items-center items-center">
-                <p className="bg-pink-50 text-stone-800 mx-10 my-10 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular"
+                <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-xs sm:text-xs md:text-md lg:text-lg border-2 border-neutral-100 w-full font-regular"
                 >Feel free to get in touch with me, or even check out my social medias!</p>
             </div>
             
@@ -106,7 +106,7 @@ export default function Contact() {
 
             {/* Section - Email Inquiries*/}
             <div className="justify-items-center items-center">
-                <p className="bg-pink-50 text-stone-800 mx-5 my-10 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular"
+                <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-xs sm:text-xs md:text-md lg:text-lg border-2 border-neutral-100 font-regular"
                 >If you have any business inquiries, please email me at <b>eliotnumber2@gmail.com</b>.
                 Thanks for stopping by, share my website if you'd like!</p>
             </div>   

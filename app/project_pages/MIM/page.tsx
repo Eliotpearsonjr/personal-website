@@ -148,62 +148,64 @@ export default function MIM() {
         </div>
 
         {/* Holds split subsections */}
-                <div className="flex flex-row justify-center items-center">
-        
-                      {/* Section Body - Summary */}
-                      <div className="flex flex-row sm:flex-row justify-center items-center w-full lg:w-full mb-5">
-                        <p className="text-stone-800 mx-6 mb-5 p-4 text-left border-b-2 border-orange-900/10 pb-2 transition-opacity duration-300 text-xl font-regular">
-                        My goal for this project was to channel a vibrant aesthetic while maintaining an educational
-            look and feel. Branding colors were utilized to draw the reader's attention to core
-            information within each page.
-                        </p>
-                      </div>
-        
-                      {/* Stamps with logos of software products used */}
-                      <div className="flex flex-col sm:flex-cols-2 md:flex-row lg:flex-row mb-2">
-                        <a className="text-center">
-                          <Image
-                            className="rotate-4"
-                            src="/Sprites/Canva_Logo_Stamp.png"
-                            width={150}
-                            height={150}
-                            alt="Canva Logo Stamp"
-                          />
-                          <p className="text-lg font-semibold">Canva</p>
-                          
-                        </a>
+        <div className="flex sm:flex-row-2 justify-center items-center">
 
-                        <a className="text-center">
-                          <Image
-                            className="rotate-356"
-                            src="/Sprites/Flipsnack_Stamp.png"
-                            width={150}
-                            height={150}
-                            alt="Flipsnack Logo Stamp"
-                          />
-                          <p className="text-lg font-semibold">Flipsnack</p>
-                          
-                        </a>
+              {/* Section Body - Summary */}
+              <div className="flex flex-col sm:flex-col md:flex-row lg:flex-row justify-center items-center w-full lg:w-full mb-5">
+                  <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-xs sm:text-xs md:text-md lg:text-lg border-2 border-neutral-100 font-regular">
+                  My goal for this project was to channel a vibrant aesthetic while maintaining an educational
+                  look and feel. Branding colors were utilized to draw the reader's attention to core
+                  information within each page.
+                  </p>
 
-                        <a
-                          className="transition-transform ease-in-out hover:scale-110"
-                          href="https://www.flipsnack.com/8757576F8D6/math-identity-matters-educator-guide"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                        <Image
-                            className="rotate-2 drop-shadow-lg"
-                            src="/Sprites/MIM_Stamp.png"
-                            width={150}
-                            height={150}
-                            alt="Playbook Stamp Button"
-                        />
-                        <p className="text-lg font-semibold">View Playbook</p>
-                    </a>
+                  {/* Stamps with logos of software products used */}
+              <div className="flex flex-row sm:flex-row md:flex-row lg:flex-row mb-2">
+                <a className="text-center">
+                  <Image
+                    className="rotate-4"
+                    src="/Sprites/Canva_Logo_Stamp.png"
+                    width={150}
+                    height={150}
+                    alt="Canva Logo Stamp"
+                  />
+                  <p className="text-sm sm:text-sm md:text-sm lg:text-md font-semibold">Canva</p>
+                  
+                </a>
 
-                        
-                      </div>
-                    </div>
+                <a className="text-center">
+                  <Image
+                    className="rotate-356"
+                    src="/Sprites/Flipsnack_Stamp.png"
+                    width={150}
+                    height={150}
+                    alt="Flipsnack Logo Stamp"
+                  />
+                  <p className="text-sm sm:text-sm md:text-sm lg:text-md font-semibold">Flipsnack</p>
+                  
+                </a>
+
+                <a
+                  className="transition-transform ease-in-out hover:scale-110"
+                  href="https://www.flipsnack.com/8757576F8D6/math-identity-matters-educator-guide"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                <Image
+                    className="rotate-2 drop-shadow-lg"
+                    src="/Sprites/MIM_Stamp.png"
+                    width={150}
+                    height={150}
+                    alt="Playbook Stamp Button"
+                />
+                <p className="text-sm sm:text-sm md:text-sm lg:text-md font-semibold">View Here</p>
+            </a>
+
+                
+              </div>
+              </div>
+
+              
+            </div>
 
         {/* Holds split subsections */}
         <div className="flex flex-col lg:flex-row gap-8 justify-center items-center">
