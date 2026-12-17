@@ -85,8 +85,8 @@ function FullBleedBanner({
         />
 
           <div className="absolute flex items-center justify-right text-2xl sm:text-5xl font-bold ml-8 sm:ml-10 md:ml-20 lg:ml-20 text-white mt-10 sm:mt-10 md:mt-15 lg:mt-15 w-100 sm:w-100 md:w-200 lg:w-200">
-              <p>Bold brand design. <br />
-                Unforgettable visual style.</p>
+              <p>Crafting vibrant brands<br />
+               people believe in.</p>
             </div>
        
       </div>
@@ -213,7 +213,7 @@ export default function Home() {
          {/* Occupational Line */}
          <div className="text-stone-700 sm:justify-items-left md:justify-items-center lg:justify-items-center">
 
-          <p className="font-heading text-xl sm:text-xl md:text-2xl lg:text-2xl font-regular ml-5 sm:ml-10 md:ml-0 lg:ml-0 mt-5">Graphic Designer, Brand Strategist, Web Developer, & Illustrator</p>
+          <p className="font-heading text-xl sm:text-xl md:text-2xl lg:text-2xl font-regular ml-5 sm:ml-10 md:ml-0 lg:ml-0 mt-5">Brand identity, social media design, and illustration for businesses tired of blending in.</p>
         </div>
 
         <div className="bg-pink-100 relative w-full max-w-screen text-stone-700 pb-10 sm:justify-items-left md:justify-items-center lg:justify-items-center">
