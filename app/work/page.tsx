@@ -42,9 +42,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_STEM_Pathways_Large.png')",
-                        }}
                         href="/project_pages/pathways"
                         target="_self"
                         rel="noopener noreferrer"
@@ -54,7 +51,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_STEM_Pathways_Large.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="LET'S GO STEM Pathways Design Work Button"
                             />
                         </div>
@@ -62,9 +60,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_CCL_Playbook.png')",
-                        }}
                         href="/project_pages/ccl_playbook"
                         target="_self"
                         rel="noopener noreferrer"
@@ -74,7 +69,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_CCL_Playbook.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="Career Connected Learning Playbook Design Work Button"
                             />
                         </div>
@@ -82,9 +78,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_RoboCEO_26.png')",
-                        }}
                         href="/project_pages/MIM"
                         target="_self"
                         rel="noopener noreferrer"
@@ -94,7 +87,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_MIM.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="Math Identity Matters Design Work Button"
                             />
                         </div>
@@ -102,9 +96,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_Football.png')",
-                        }}
                         href="/project_pages/football"
                         target="_self"
                         rel="noopener noreferrer"
@@ -114,7 +105,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_Football.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="Football Portfolio Design Work Button"
                             />
                         </div>
@@ -122,9 +114,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_Plip_Pets.png')",
-                        }}
                         href="/project_pages/plip_pets"
                         target="_self"
                         rel="noopener noreferrer"
@@ -134,7 +123,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_Plip_Pets_Inner.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="Plip Pets Button"
                             />
                         </div>
@@ -142,9 +132,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_RoboCEO_26.png')",
-                        }}
                         href="/project_pages/roboceo"
                         target="_self"
                         rel="noopener noreferrer"
@@ -154,7 +141,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_RoboCEO_Spring_26.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="LET'S GO RoboCEO Design Work Button"
                             />
                         </div>
@@ -162,9 +150,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_Arts_Rise.png')",
-                        }}
                         href="/project_pages/rise"
                         target="_self"
                         rel="noopener noreferrer"
@@ -174,7 +159,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_Arts_Rise.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="RISE Button"
                             />
                         </div>
@@ -184,9 +170,6 @@ export default function Work() {
 
                     <a
                         //className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_LETSGO.png')",
-                        }}
                         
                         //href="/project_pages/lets_go"
                         //target="_self"
@@ -197,7 +180,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_LETSGO.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="LET'S GO Design Work Button"
                             />
                         </div>
@@ -205,9 +189,6 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_Swatches.png')",
-                        }}
                         href="/project_pages/swatches"
                         target="_self"
                         rel="noopener noreferrer"
@@ -217,7 +198,8 @@ export default function Work() {
                             className="drop-shadow-lg rounded-xl"
                             src="/Sprites/thumbnails/Thumbnail_Swatches.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="Swatches App Branding and Design Work Button"
                             />
                         </div>
@@ -226,9 +208,6 @@ export default function Work() {
 { /*
                     <a
                         className="transition-transform ease-in-out hover:scale-102"
-                        style={{
-                            ['--image-mask' as any]: "url('/Sprites/thumbnails/Thumbnail_Sprout.png')",
-                        }}
                         // href="/project_pages/beer_n_bots"
                         target="_self"
                         rel="noopener noreferrer"
@@ -238,7 +217,8 @@ export default function Work() {
                             className="drop-shadow-lg"
                             src="/Sprites/thumbnails/Thumbnail_Reward_Sprout_Locked.png"
                             width={600}
-                            height={400}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="Reward Sprout Button LOCKED"
                             />
                         </div>

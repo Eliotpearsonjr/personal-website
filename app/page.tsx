@@ -169,7 +169,6 @@ function LatestWorkGallery() {
                       // mr-5 is the space after every slide, so the gap is identical everywhere, including where the loop restarts.
                       // hover:z-10 / focus-visible:z-10 lift the active slide in front of its neighbors.
                       className="relative group shimmer-button shrink-0 w-72 sm:w-135 mr-5 transition-transform ease-in-out hover:scale-130 hover:z-10 focus-visible:z-10"
-                      style={{ "--image-mask": `url('${item.src}')` } as React.CSSProperties}
                       href={item.href}
                       target="_self"
                       rel="noopener noreferrer"
@@ -180,8 +179,13 @@ function LatestWorkGallery() {
                           className="drop-shadow-lg w-full h-auto rounded-xl"
                           src={item.src}
                           width={600}
-                          height={400}
-                          sizes="(min-width: 640px) 384px, 288px"
+                          height={338}
+                          // slides are 540px wide from sm up (288px on phones) and grow 1.3x on hover
+                          sizes="(min-width: 640px) 702px, 288px"
+                          // load right away: the track is always moving, so waiting until a slide
+                          // nears the screen is what made slides show up blank. All copies share
+                          // the same URL, so each image still downloads only once.
+                          loading="eager"
                           alt={copy > 0 ? "" : item.alt}
                           draggable={false}
                         />

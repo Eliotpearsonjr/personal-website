@@ -78,12 +78,10 @@ body {
     rgba(255, 255, 255, 0) 90%
   );
   background-size: 200% 150%;
-  -webkit-mask-image: var(--image-mask);
-  -webkit-mask-repeat: no-repeat;
-  -webkit-mask-size: cover;
-  mask-image: var(--image-mask);
-  mask-repeat: no-repeat;
-  mask-size: cover;
+  /* The shine is clipped to the thumbnail by the rounded corners above (matching the
+     image's rounded-xl). It used to use the thumbnail itself as a CSS mask, which made
+     the browser download every full-size original PNG (up to 3.4 MB each) on top of
+     the optimized image, and the thumbnails have no transparency, so it did nothing. */
 }
 
 .shimmer-button:hover::before {
