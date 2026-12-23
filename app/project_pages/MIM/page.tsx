@@ -139,7 +139,7 @@ export default function MIM() {
           </p>
 
           <p className="bg-green-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
-              Consumer Goods
+              Editorial Design
           </p>
 
           <p className="bg-teal-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
