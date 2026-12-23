@@ -135,10 +135,10 @@ export default function Roboceo() {
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full mb-5">
             <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-lg border-2 border-neutral-100 font-regular">
-              My intention for RoboCEO was to create enaging materials for
-              driving sponsorhips, and visually enticing social media graphics,
+              My intention for RoboCEO was to create engaging materials for
+              driving sponsorships, and visually enticing social media graphics,
               highlighting event participants. Using industrial elements and
-              striking colors, my goal was to create an energentic visual
+              striking colors, my goal was to create an energetic visual
               identity while maintaining a corporate appeal.
             </p>
           </div>

@@ -134,7 +134,7 @@ export default function CCLPlaybook() {
             <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-lg border-2 border-neutral-100 font-regular">
               This project was made per request of a client who wished to visualize their portfolio of
               scouting reports. <b> I DO NOT claim ownership of any of the metrics or written material, 
-              which remians intellectual property of the client. </b> I used <b> Canva</b> to realize the client's vision.
+              which remains intellectual property of the client. </b> I used <b> Canva</b> to realize the client's vision.
             </p>
           </div>
 

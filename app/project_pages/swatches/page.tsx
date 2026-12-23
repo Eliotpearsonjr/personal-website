@@ -65,9 +65,9 @@ export default function Swatches() {
                     <div className="flex flex-col sm:flex-row gap-4 w-full lg:w-full mb-5">
                         <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
                             Swatches is a color palette app that I made to have a simple and clean place to keep track
-                            of my color palettes for graphic design work. This one is minialist and free of ads cluttering
+                            of my color palettes for graphic design work. This one is minimalist and free of ads cluttering
                             the swatches of color.
-                            I created this app with <b> Next .Js,</b> and mockups using <b>Proceate.</b>              
+                            I created this app with <b> Next .Js,</b> and mockups using <b>Procreate.</b>              
                         </p>
                     </div>
                 
