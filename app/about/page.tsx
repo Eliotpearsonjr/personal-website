@@ -122,7 +122,7 @@ export default function About() {
                             </p>
 
                             <p className="bg-green-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-lg">
-                                Consumer Goods
+                                Editorial Design
                             </p>
 
                             <p className="bg-teal-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-lg">
