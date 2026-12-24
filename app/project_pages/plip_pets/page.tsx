@@ -250,9 +250,10 @@ export default function PlipPets() {
                       {/* Section Body - Summary */}
                       <div className="flex flex-row sm:flex-row justify-center items-center w-full lg:w-full mb-5">
                         <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
-                        Plip Pets is a handcrafted world full of adorable, wondrous creatures known as 'Plips'.
-                        Join Capymel and his friends in making everyday the best it can be.
-                        Each Plip has their own story and aesthetic; unique, playful, and just downright cute!
+                        Plip Pets is my original character brand: a handcrafted world full of adorable, wondrous creatures known as 'Plips'.
+                        I create everything from the characters and logo to the illustrations and apparel designs.
+                        Join Capymel and his friends in making every day the best it can be.
+                        Each Plip has its own story and aesthetic: unique, playful, and just downright cute!
                         </p>
                       </div>
         
