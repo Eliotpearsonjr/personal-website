@@ -1,388 +1,287 @@
 "use client";
 import Image from "next/image";
-import {useState} from "react";
+import { useState } from "react";
 import SiteHeader from "../../components/SiteHeader";
+
 // Personal Portfolio Website
-// LET'S GO Subpage
+// LET'S GO Illustrations Subpage
 // Eliot Pearson Jr
-// Developement Started: 5/2/25
+// Developement Started: 5/7/2026
 
 // cute candy stripe border for each gallery element
 function CandyFrame({ children }: { children: React.ReactNode }) {
-    return (
-      <div
-        className="rounded-2xl p-[10px] sm:p-1"
-        style={{
-          background:
-            "repeating-linear-gradient(45deg, rgba(255, 221, 182, 0.8) 0 14px, rgba(255, 255, 255, 0.8) 14px 28px, rgb(150, 218, 241, 0.8) 28px 42px, rgb(255, 255, 255, 0.8) 42px 56px)",
-        }}
-      >
-        {/* white inner panel */}
-        <div className="rounded-xl">
-          {children}
-        </div>
-      </div>
-    );
+  return (
+    <div
+      className="rounded-2xl p-[2px]"
+      style={{
+        background:
+          "repeating-linear-gradient(45deg, rgba(255, 221, 182, 0.8) 0 14px, rgba(255, 255, 255, 0.8) 14px 28px, rgb(150, 218, 241, 0.8) 28px 42px, rgb(255, 255, 255, 0.8) 42px 56px)",
+      }}
+    >
+      {/* white inner panel */}
+      <div className="rounded-xl">{children}</div>
+    </div>
+  );
 }
 
-export default function Letsgo() {
+export default function LetsGo() {
+  // lightbox state
+  const [selectedImageIndex, setSelectedImageIndex] = useState<number | null>(
+    null
+  );
 
-    // varibles for selecting plip type descriptions
-    const [selectedPlip, setSelectedPlip] = useState<string | null>(null);
+  // gallery images
+  const galleryItems = [
+    {
+        type: "image",
+        src: "/Sprites/LETSGO_Sticker_Bento_1.png",
+        thumbnail:"",
+        alt: "Bento graphic of LET'S GO Character Illustration Stickers",
+    },
 
-    // descriptions for each plip type
-    const plipInfo: { [key: string]: string } = {
-        Cozy: "This Otter Engineer is always thinking about what to fix next. He carries his trusty wrench where ever he goes to lend a helping hand!",
-        Fluffy: "RockBot is an experienced archeaologist who loves to unearth new, interactive ways to teach everyone about STEM.",
-        Winter: "This bubbling bottle is a potion chockful of STEM topics, sure to help any student empower their own future!",
-        Woodsy: "RockBot searches far and wide for his next geologic excursion, as he seeks to understand the science of our great planet.",
-      };
-
-    return (
-        // inner postcard background
-        <>
-        <SiteHeader />
-        <div className="bg-pink-100 text-stone-700 my-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
-
-            {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
-            <div className="flex flex-col mt-10">
-            
-                <Image
-                    className="mx-auto block h-auto"
-                    src="/Sprites/Lets_Go_Logo_Sticker.webp"
-                    width={400}
-                    height={400}
-                    alt="LET'S GO Logo Header"
-                />
-
-                {/* Section Title - Plip Pets */}
-                <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 ml-7 mr-7 mb-2">
-                    <p className="font-heading text-4xl font-semibold">LET'S GO - Empowering Futures with STEM</p>
-                </div>
-
-                {/* Holds split subsections */}
-                <div className="flex flex-col lg:flex-row gap-8 justify-center items-center">
-                    {/* Section Body - Summary */}
-
-                    <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full mb-5">
-                        <p className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 text-2xl font-regular">
-                        I have designed promotional graphics, original characters, and student-facing materials for LET'S GO,
-                        helping the non-profit to boost its brand recognition and community engagement. I used <b>Canva </b>
-                        and <b>Procreate </b> to create refreshing designs for the organization's digital presence.
-                        </p>
-                    </div>
-                
-
-                    {/* Stamps with logos of software products used */}
-                    <div className= "flex flex-row ml-5 mb-5">
-                        <a className="text-center">
-                            <Image
-                                className="rotate-4"
-                                src="/Sprites/Canva_Logo_Stamp.png"
-                                width={250}
-                                height={250}
-                                alt="Canva Logo Stamp"
-                            />
-                            <p className="text-lg font-semibold">Canva</p>
-                        </a>
-
-                        <a className="text-center">
-                            <Image
-                                className="rotate-357"       
-                                src="/Sprites/Procreate_Stamp.webp"
-                                width={250}
-                                height={250}
-                                alt="Procreate Logo Stamp"
-                            />
-                            <p className="text-lg font-semibold">Procreate</p>
-                        </a>
-                    </div>
-                </div>
-                
-                {/* Section Title - Photo Gallery */}
-                <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 mb-2">
-                    <p className="font-heading text-2xl font-semibold">Promotional Materials</p>
-                </div>
-
-                {/* horizontal scrollable gallery */}
-                {/* Centers Gallery in middle of screen */}
-                
-                <CandyFrame>
-                    <div className="bg-stone-50 my-2 mx-2 pt-8 pb-8 px-8 rounded-xl overflow-x-auto">
-                        <div className="flex space-x-6 items-center justify-start min-w-fit w-max">
-
-                            <a
-                                className="transition-transform ease-in-out hover:scale-110"
-                                href="/Sprites/LETS_GO_Rack_Card_Page1.png"
-                                target="_self"
-                                rel="noopener noreferrer"
-                            >
-                                <Image
-                                    className="rounded-xl drop-shadow-lg"
-                                    src="/Sprites/LETS_GO_Rack_Card_Page1.png"
-                                    width={200}
-                                    height={200}
-                                    alt="LET'S GO STEM Rack Card"
-                                />
-                            </a>
-
-                            <a
-                                className="transition-transform ease-in-out hover:scale-110"
-                                href="/Sprites/LETS_GO_Rack_Card_Page2.png"
-                                target="_self"
-                                rel="noopener noreferrer"
-                            >
-                                <Image
-                                    className="rounded-xl drop-shadow-lg"
-                                    src="/Sprites/LETS_GO_Rack_Card_Page2.png"
-                                    width={200}
-                                    height={200}
-                                    alt="LET'S GO STEM Rack Card"
-                                />
-                            </a>
-
-                            <a
-                                className="transition-transform ease-in-out hover:scale-110"
-                                href="/Sprites/Sticker_Choice_Sheet.png"
-                                target="_self"
-                                rel="noopener noreferrer"
-                            >
-                                <Image
-                                    className="rounded-xl drop-shadow-lg"
-                                    src="/Sprites/Sticker_Choice_Sheet.png"
-                                    width={210}
-                                    height={210}
-                                    alt="LET'S GO STEM Connect Event Poster"
-                                />
-                            </a>
+    {
+        type: "image",
+        src: "/Sprites/LETSGO_Sticker_Bento_2.png",
+        thumbnail:"",
+        alt: "Bento graphic of LET'S GO Character Illustration Stickers Part 2",
+    },
 
 
-                        </div>
-                    </div>
-                </CandyFrame>
+    
 
+  ];
 
+  const openLightbox = (index: number) => {
+    setSelectedImageIndex(index);
+  };
 
+  const closeLightbox = () => {
+    setSelectedImageIndex(null);
+  };
 
-                {/* Section Title - Original Characters */}
-                <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 my-4">
-                    <p className="font-heading text-2xl font-semibold">Event Graphics</p>
-                </div>
+  const showPreviousImage = () => {
+    if (selectedImageIndex === null) return;
 
-                {/* Gameplay Images - horizontal scrollable gallery, scales with screen */}
-                <CandyFrame>
-                    <div className="bg-stone-50 my-2 mx-2 pt-8 pb-8 px-8 rounded-xl overflow-x-auto">
-                        <div className="flex space-x-10 items-center justify-start min-w-fit w-max">
+    setSelectedImageIndex(
+      (selectedImageIndex - 1 + galleryItems.length) % galleryItems.length
+    );
+  };
 
-                        <a
-                                className="transition-transform ease-in-out hover:scale-110"
-                                href="/Sprites/RoboCEO_Sandwich_Poster.png"
-                                target="_self"
-                                rel="noopener noreferrer"
-                            >
-                                <Image
-                                    className="rounded-xl drop-shadow-lg"
-                                    src="/Sprites/RoboCEO_Sandwich_Poster.png"
-                                    width={350}
-                                    height={350}
-                                    alt="LET'S GO RoboCEO Event Poster"
-                                />
-                            </a>
+  const showNextImage = () => {
+    if (selectedImageIndex === null) return;
 
-                            <a
-                                className="transition-transform ease-in-out hover:scale-110"
-                                href="/Sprites/All_Drivers_Robo_CEO_Card.png"
-                                target="_self"
-                                rel="noopener noreferrer"
-                            >
-                                <Image
-                                    className="rounded-xl drop-shadow-lg"
-                                    src="/Sprites/All_Drivers_Robo_CEO_Card.png"
-                                    width={450}
-                                    height={450}
-                                    alt="LET'S GO RoboCEO Promotional Poster"
-                                />
-                            </a>
+    setSelectedImageIndex(
+      (selectedImageIndex + 1) % galleryItems.length
+    );
+  };
 
-                            <a
-                                className="transition-transform ease-in-out hover:scale-110"
-                                href="/Sprites/Driver_Tag.png"
-                                target="_self"
-                                rel="noopener noreferrer"
-                            >
-                                <Image
-                                    className="rounded-xl drop-shadow-lg"
-                                    src="/Sprites/Driver_Tag.png"
-                                    width={450}
-                                    height={450}
-                                    alt="LET'S GO RoboCEO Driver Announcement and Nametag template"
-                                />
-                            </a>
+  return (
+    // inner postcard background
+    <>
+    <SiteHeader />
+    <div className="bg-pink-100 text-stone-700 mb-10 p-4 border-2 border-rose-200 transition-opacity duration-300">
+      {/* text box div, mt-35 makes the top border of the postcard visible from the header */}
+      <div className="flex flex-col">
+        
 
-                            <a
-                                className="transition-transform ease-in-out hover:scale-110"
-                                href="/Sprites/STEM_Connect_Poster.png"
-                                target="_self"
-                                rel="noopener noreferrer"
-                            >
-                                <Image
-                                    className="rounded-xl drop-shadow-lg"
-                                    src="/Sprites/STEM_Connect_Poster.png"
-                                    width={300}
-                                    height={300}
-                                    alt="LET'S GO STEM Connect Event Poster"
-                                />
-                            </a>
+        {/* Section Title - STEM Pathways */}
+        <div className="text-stone-700 border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 mb-2 sm:justify-items-left md:justify-items-center lg:justify-items-center">
+          <p className="font-heading text-xl sm:text-xl md:text-3xl lg:text-4xl font-extrabold">
+            LET'S GO
+          </p>
 
-                            
-                            
+          
+        </div>
 
-                        </div>
-                    </div>
-                </CandyFrame>
+        
 
+        {/* Core Skills Tags */}
+        <div className="flex border-b-2 border-orange-900/10 pb-2 mx-2 sm:mx-2 md:mx-6 lg:mx-7 sm:justify-items-left md:justify-items-center lg:justify-items-center justify-center overflow-x-auto">
 
-                {/* Section Body - Core Gameplay */}
-                <div className="bg-pink-50 text-stone-800 ml-5 mr-5 my-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-300 font-regular">
-                    <p className="text-2xl font-regular">
-                        LET’S GO is a non-profit with to mission create economic success for underserved and marginalized communities through STEM education
-                        and workforce development. These events were hosted to enagage the local community
-                        and drive donations to fund their educational programming.
-                    </p>
-                    
-                </div>
+          <p className="bg-rose-300 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Illustration
+          </p>
 
-                {/* Section Title - Plip Types */}
-                <div className="text-stone-700 border-b-2 border-rose-900/10 pb-2 ml-7 mr-7 mt-4 mb-4">
-                    <p className="font-heading text-2xl font-semibold">Sticker Designs</p>
-                </div>
+          <p className="bg-rose-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Brand Strategy
+          </p>
 
-                {/* Section Body - Stickers Introduction */}
-                <div className="bg-pink-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-rose-900/30 transition-opacity duration-30 font-regular">
-                    <p className="text-2xl font-regular">
-                        These sticker designs have been printed and given out during events, pop-ups, and to students during school-year programming. 
-                        <b> Click each design to learn more!</b>
-                    </p>
-                </div>
+          <p className="bg-teal-400 text-white mx-1 p-2 px-8 rounded-xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-sm">
+              Print & Prepress
+          </p>
+        </div>
 
-                <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 items-center justify-items-center gap-1 font-[family-name:var(--font-geist-sans)]">
+        {/* Holds split subsections */}
+        <div className="flex flex-row justify-center items-center">
 
-                    {/* Sticker Icons */}
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Cozy")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/Otter_Mascot_Sticker_Concept.png"
-                            width={300}
-                            height={300}
-                            alt="Otter Sticker"
-                        />
-                    </div>
+              {/* Section Body - Summary */}
+              <div className="flex flex-col sm:flex-col md:flex-row lg:flex-row justify-center items-center w-full lg:w-full mb-5">
+                <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
+                I have designed promotional graphics, original characters, and student-facing materials for LET'S GO,
+                helping the non-profit to boost its brand recognition and community engagement.
+                </p>
 
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Fluffy")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/STEM_Robot.png"
-                            width={300}
-                            height={300}
-                            alt="RockBot STEM Sticker"
-                        />
-                    </div>
+                {/* Stamps with logos of software products used */}
+              <div className="flex flex-row sm:flex-row md:flex-row lg:flex-row mb-2">
+              <a className="text-center">
+                  <Image
+                    className="rotate-4"
+                    src="/Sprites/Figma_Stamp.png"
+                    width={100}
+                    height={100}
+                    alt="Figma Logo Stamp"
+                  />
+                  <p className="text-sm sm:text-sm md:text-md lg:text-md font-semibold">Figma</p>
+                  
+                </a> 
 
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Winter")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/Stem_Potion_Sticker_Concept.png"
-                            width={300}
-                            height={300}
-                            alt="STEM Potion Sticker"
-                        />
-                    </div>
+                <a className="text-center">
+                  <Image
+                    className="rotate-4"
+                    src="/Sprites/Canva_Logo_Stamp.png"
+                    width={100}
+                    height={100}
+                    alt="Canva Logo Stamp"
+                  />
+                  <p className="text-sm sm:text-sm md:text-md lg:text-md font-semibold">Canva</p>
+                  
+                </a> 
 
-                    <div
-                        className="flex flex-col items-center text-center cursor-pointer transition-transform ease-in-out hover:scale-120 text-center"
-                        onClick={() => setSelectedPlip("Woodsy")}
-                    >
-                        <Image
-                            className="rounded-xl drop-shadow-md"
-                            src="/Sprites/Robot_Venture_Sticker3.png"
-                            width={300}
-                            height={300}
-                            alt="RockBot Sticker"
-                        />
-                    </div>
-                    
-                </div>
+                <a className="text-center">
+                  <Image
+                    className="rotate-356"
+                    src="/Sprites/Procreate_Stamp.png"
+                    width={100}
+                    height={100}
+                    alt="Procreate Logo Stamp"
+                  />
+                  <p className="text-sm sm:text-sm md:text-md lg:text-md font-semibold">Procreate</p>
+                  
+                </a>
+              </div>
+              </div>
 
-                {/* pop-up div that displays plip type info when clicked */}
-                {selectedPlip == "Fluffy" && (
-                    <div className="bg-blue-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-blue-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-xl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-                {selectedPlip == "Cozy" && (
-                    <div className="bg-blue-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-blue-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-xl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-                {selectedPlip == "Winter" && (
-                    <div className="bg-blue-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-blue-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-xl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-                {selectedPlip == "Woodsy" && (
-                    <div className="bg-blue-50 text-stone-800 ml-5 mr-5 mb-5 p-4 rounded-2xl text-left border-2 border-blue-900/30 shadow-lg transition-opacity duration-300 font-regular">
-
-                        {/* 'close' button for information pop-up */}
-                        <button
-                            onClick={() => setSelectedPlip(null)}
-                            className="text-xl text-right block ml-auto text-pink-700 hover:underline"
-                        >
-                            Close
-                        </button>
-
-                        <p className="text-2xl font-medium">{plipInfo[selectedPlip]}</p>
-                    </div>
-                )}
-
+              
             </div>
-            
-        </div>
-        </>
-    );
+
+        
+
+        {/* Responsive Gallery */}
+        <CandyFrame>
+          <div className="bg-stone-50 my-2 mx-2 p-6 rounded-xl">
+
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+              {galleryItems.map((item, index) => (
+                <button
+                  key={item.src}
+                  type="button"
+                  onClick={() => openLightbox(index)}
+                  className="group relative overflow-hidden rounded-xl transition-transform duration-300 hover:scale-102 focus:outline-none"
+                >
+                  {item.type === "image" ? (
+                    <Image
+                      className="rounded-xl drop-shadow-lg w-full h-auto object-cover"
+                      src={item.src}
+                      width={600}
+                      height={600}
+                      alt={item.alt}
+                    />
+                  ) : (
+                    <div className="relative">
+                      <Image
+                        className="rounded-xl drop-shadow-lg w-full h-auto object-cover"
+                        src= {item.thumbnail}
+                        width={600}
+                        height={600}
+                        alt={item.alt}
+                      />
+
+                      <div className="absolute inset-0 flex items-center justify-center bg-black/20 rounded-xl">
+                        <div className="bg-white/90 text-black text-3xl rounded-full w-20 h-20 flex items-center justify-center shadow-lg">
+                          ▶
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="absolute inset-0 bg-black/0 group-hover:bg-white/10 transition-colors duration-300 rounded-xl" />
+                </button>
+              ))}
+            </div>
+          </div>
+        </CandyFrame>
+
+        <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-xl border-2 border-neutral-100 font-regular">
+        Bright, cheerful, and full of personality, the original mascots I illustrated for LET'S GO give robotics, 3D design, and engineering a friendly face, 
+        turning big STEM ideas into something students want to explore. The characters were also printed as stickers and handed out as rewards for students 
+        participating in the organization's STEM activities and classes, giving kids a fun keepsake to celebrate what they learned!
+                </p>
+
+        {/* Lightbox */}
+        {selectedImageIndex !== null && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-stone-200/70 p-4">
+            {/* Close Button */}
+            <button
+              type="button"
+              onClick={closeLightbox}
+              className="absolute top-5 right-5 text-stone-500 text-5xl font-bold hover:scale-110 transition-transform"
+              aria-label="Close lightbox"
+            >
+              ×
+            </button>
+
+            {/* Previous Button */}
+            <button
+              type="button"
+              onClick={showPreviousImage}
+              className="absolute left-4 sm:left-8 text-white text-5xl font-bold bg-stone-500 hover:bg-pink-300 px-4 py-2 rounded-full transition-colors"
+              aria-label="Previous image"
+            >
+              ‹
+            </button>
+
+            {/* Main Image */}
+            <div className="relative max-w-5xl w-full flex justify-center items-center">
+              {galleryItems[selectedImageIndex].type === "image" ? (
+                <Image
+                  className="rounded-2xl object-contain max-h-[85vh] w-auto h-auto"
+                  src={galleryItems[selectedImageIndex].src}
+                  width={1400}
+                  height={1400}
+                  alt={galleryItems[selectedImageIndex].alt}
+                />
+              ) : (
+                <video
+                  className="rounded-2xl max-h-[85vh] w-full bg-black"
+                  controls
+                  autoPlay
+                >
+                  <source
+                    src={galleryItems[selectedImageIndex].src}
+                    type="video/mp4"
+                  />
+                  Your browser does not support the video tag.
+                </video>
+              )}
+            </div>
+
+            {/* Next Button */}
+            <button
+              type="button"
+              onClick={showNextImage}
+              className="absolute right-4 sm:right-8 text-white text-5xl font-bold bg-stone-500 hover:bg-pink-300 px-4 py-2 rounded-full transition-colors"
+              aria-label="Next image"
+            >
+              ›
+            </button>
+          </div>
+        )}
+      </div>
+
+      
+    </div>
+    </>
+  );
 }
+

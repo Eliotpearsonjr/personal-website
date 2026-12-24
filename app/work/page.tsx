@@ -42,21 +42,42 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        href="/project_pages/pathways"
+                        href="/project_pages/plip_pets"
                         target="_self"
                         rel="noopener noreferrer"
                         >
                         <div className="motion-target">
                             <Image
                             className="drop-shadow-lg rounded-xl"
-                            src="/Sprites/thumbnails/Thumbnail_STEM_Pathways_Large.png"
+                            src="/Sprites/thumbnails/Thumbnail_Plip_Pets_Inner.png"
                             width={600}
                             height={338}
                             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                            alt="LET'S GO STEM Pathways Design Work Button"
+                            alt="Plip Pets Button"
                             />
                         </div>
                     </a>
+
+                    <a
+                        className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
+                        
+                        href="/project_pages/lets_go"
+                        target="_self"
+                        rel="noopener noreferrer"
+                        >
+                        <div className="motion-target">
+                            <Image
+                            className="drop-shadow-lg rounded-xl"
+                            src="/Sprites/thumbnails/Thumbnail_LETSGO.png"
+                            width={600}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                            alt="LET'S GO Design Work Button"
+                            />
+                        </div>
+                    </a>
+
+                    
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
@@ -72,24 +93,6 @@ export default function Work() {
                             height={338}
                             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="Career Connected Learning Playbook Design Work Button"
-                            />
-                        </div>
-                    </a>
-
-                    <a
-                        className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        href="/project_pages/MIM"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <div className="motion-target">
-                            <Image
-                            className="drop-shadow-lg rounded-xl"
-                            src="/Sprites/thumbnails/Thumbnail_MIM.png"
-                            width={600}
-                            height={338}
-                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                            alt="Math Identity Matters Design Work Button"
                             />
                         </div>
                     </a>
@@ -114,36 +117,36 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        href="/project_pages/plip_pets"
+                        href="/project_pages/pathways"
                         target="_self"
                         rel="noopener noreferrer"
                         >
                         <div className="motion-target">
                             <Image
                             className="drop-shadow-lg rounded-xl"
-                            src="/Sprites/thumbnails/Thumbnail_Plip_Pets_Inner.png"
+                            src="/Sprites/thumbnails/Thumbnail_STEM_Pathways_Large.png"
                             width={600}
                             height={338}
                             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                            alt="Plip Pets Button"
+                            alt="LET'S GO STEM Pathways Design Work Button"
                             />
                         </div>
                     </a>
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        href="/project_pages/roboceo"
+                        href="/project_pages/MIM"
                         target="_self"
                         rel="noopener noreferrer"
                         >
                         <div className="motion-target">
                             <Image
                             className="drop-shadow-lg rounded-xl"
-                            src="/Sprites/thumbnails/Thumbnail_RoboCEO_Spring_26.png"
+                            src="/Sprites/thumbnails/Thumbnail_MIM.png"
                             width={600}
                             height={338}
                             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                            alt="LET'S GO RoboCEO Design Work Button"
+                            alt="Math Identity Matters Design Work Button"
                             />
                         </div>
                     </a>
@@ -166,23 +169,20 @@ export default function Work() {
                         </div>
                     </a>
 
-                    
-
                     <a
-                        //className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        
-                        //href="/project_pages/lets_go"
-                        //target="_self"
-                        //rel="noopener noreferrer"
+                        className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
+                        href="/project_pages/roboceo"
+                        target="_self"
+                        rel="noopener noreferrer"
                         >
                         <div className="motion-target">
                             <Image
                             className="drop-shadow-lg rounded-xl"
-                            src="/Sprites/thumbnails/Thumbnail_LETSGO.png"
+                            src="/Sprites/thumbnails/Thumbnail_RoboCEO_Spring_26.png"
                             width={600}
                             height={338}
                             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                            alt="LET'S GO Design Work Button"
+                            alt="LET'S GO RoboCEO Design Work Button"
                             />
                         </div>
                     </a>

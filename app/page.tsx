@@ -103,6 +103,11 @@ const latestWork = [
     alt: "LET'S GO STEM Pathways Design Work",
   },
   {
+    href: "/project_pages/plip_pets",
+    src: "/Sprites/thumbnails/Thumbnail_Plip_Pets_Inner.png",
+    alt: "Plip Pets Design Work",
+  },
+  {
     href: "/project_pages/ccl_playbook",
     src: "/Sprites/thumbnails/Thumbnail_CCL_Playbook.png",
     alt: "Career Connected Learning Playbook Design Work",
@@ -117,11 +122,7 @@ const latestWork = [
     src: "/Sprites/thumbnails/Thumbnail_Football.png",
     alt: "Football Portfolio Design Work",
   },
-  {
-    href: "/project_pages/plip_pets",
-    src: "/Sprites/thumbnails/Thumbnail_Plip_Pets_Inner.png",
-    alt: "Plip Pets Design Work",
-  },
+  
 ];
 
 // The track holds this many identical back-to-back copies of the slides. It loops by
