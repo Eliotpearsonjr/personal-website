@@ -117,6 +117,24 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
+                        href="/project_pages/swatches"
+                        target="_self"
+                        rel="noopener noreferrer"
+                        >
+                        <div className="motion-target">
+                            <Image
+                            className="drop-shadow-lg rounded-xl"
+                            src="/Sprites/thumbnails/Thumbnail_Swatchstar.png"
+                            width={600}
+                            height={338}
+                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                            alt="Swatchstar App Branding and Design Work Button"
+                            />
+                        </div>
+                    </a>
+
+                    <a
+                        className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
                         href="/project_pages/pathways"
                         target="_self"
                         rel="noopener noreferrer"
@@ -183,24 +201,6 @@ export default function Work() {
                             height={338}
                             sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                             alt="LET'S GO RoboCEO Design Work Button"
-                            />
-                        </div>
-                    </a>
-
-                    <a
-                        className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        href="/project_pages/swatches"
-                        target="_self"
-                        rel="noopener noreferrer"
-                        >
-                        <div className="motion-target">
-                            <Image
-                            className="drop-shadow-lg rounded-xl"
-                            src="/Sprites/thumbnails/Thumbnail_Swatches.png"
-                            width={600}
-                            height={338}
-                            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                            alt="Swatches App Branding and Design Work Button"
                             />
                         </div>
                     </a>
