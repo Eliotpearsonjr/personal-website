@@ -46,8 +46,9 @@ export default function About() {
                             I’ve been drawing and designing for as long as I can remember. My science fair presentations in grade school always turned 
                             into "how can I make my poster board look the prettiest?", rather than having the coolest experiment of the class. <br />
                             <br />
-                            Now, I bring that same eye for making ideas look their best to my clients, using illustration and design to craft visual 
-                            identities built to captivate and inspire.
+                             Then I earned a computer science degree and learned to build the experiment, too. Now I bring both sides to my work, pairing
+                             illustration and brand design with front-end development to create brand identities that captivate and websites and apps that
+                             are easy to use.
                         </p>
                     </div>
                 
