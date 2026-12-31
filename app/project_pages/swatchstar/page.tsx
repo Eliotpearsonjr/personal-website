@@ -34,19 +34,19 @@ export default function SwatchStar() {
   const galleryItems = [
     {
         type: "image",
-        src: "/Sprites/swatchstar/Swatchstar_port_1.png",
+        src: "/Sprites/swatchstar/swatchstar_port_1.png",
         alt: "Starswatch app screenshot of brand palette stars",
     },
 
     {
         type: "image",
-        src: "/Sprites/swatchstar/Swatchstar_port_2.png",
+        src: "/Sprites/swatchstar/swatchstar_port_2.png",
         alt: "Starswatch app screenshot of brand palette sqaures with hexcodes",
     },
 
     {
         type: "image",
-        src: "/Sprites/swatchstar/Swatchstar_port_3.png",
+        src: "/Sprites/swatchstar/swatchstar_port_3.png",
         alt: "Starswatch app screenshot of example palette",
     },
 
