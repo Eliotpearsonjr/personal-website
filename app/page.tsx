@@ -108,9 +108,9 @@ const latestWork = [
     alt: "Plip Pets Design Work",
   },
   {
-    href: "/project_pages/ccl_playbook",
-    src: "/Sprites/thumbnails/Thumbnail_CCL_Playbook.png",
-    alt: "Career Connected Learning Playbook Design Work",
+    href: "/project_pages/swatchstar",
+    src: "/Sprites/thumbnails/Thumbnail_Swatchstar.png",
+    alt: "Swatchstar App and Design Work",
   },
   {
     href: "/project_pages/MIM",

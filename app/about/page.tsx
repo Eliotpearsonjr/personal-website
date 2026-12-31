@@ -118,7 +118,7 @@ export default function About() {
                                 Short-Form Video
                             </p>
 
-                            <p className="bg-lime-400 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-lg">
+                            <p className="bg-lime-500 text-white mx-1 p-4 rounded-2xl text-center text-sm sm:text-sm md:text-lg lg:text-lg font-bold drop-shadow-lg">
                                 Logo Design
                             </p>
 

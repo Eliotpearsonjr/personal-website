@@ -117,7 +117,7 @@ export default function Work() {
 
                     <a
                         className="relative group shimmer-button transition-transform ease-in-out hover:scale-102"
-                        href="/project_pages/swatches"
+                        href="/project_pages/swatchstar"
                         target="_self"
                         rel="noopener noreferrer"
                         >
