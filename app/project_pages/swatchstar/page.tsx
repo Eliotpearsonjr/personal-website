@@ -115,7 +115,7 @@ export default function SwatchStar() {
 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full lg:w-full">
             <p className="bg-white text-stone-800 mx-2 my-5 p-4 rounded-2xl text-left text-sm sm:text-sm md:text-lg lg:text-lg border-2 border-neutral-100 font-regular">
-              Swatchstar is a color palette app that I made created to build color palettes when doing design work. 
+              Swatchstar is a color palette app that I created to build color palettes when doing design work. 
               Simplistic and free of ads, Swatchstar is a dreamy and charming way to present colors for a project.
             </p>
           </div>
